@@ -1,5 +1,16 @@
 # SpikePlanted — metodologia e roteiro de defesa
 
+## Aplicação das técnicas no produto
+
+Esta documentação é de desenvolvimento e não é publicada no site. A interface não contém roteiro de apresentação ou guia de defesa.
+
+- `src/similarity.js`: busca K vizinhos de um jogador no recorte recebido da API. Usa ACS, ADR, K/D, KAST, assistências/round e primeiras eliminações/round. Exclui perfis incompletos, duplicados e abaixo do mínimo de rounds. Padroniza por z-score, remove dimensões constantes e ordena por distância euclidiana. É recuperação por similaridade, não um classificador supervisionado: não alegamos acurácia ou treino/teste dessa busca. K controla quantos perfis retornam.
+- `src/app.js`: aplica a busca após a consulta e a recalcula ao trocar jogador, K ou amostra. Alterar filtros invalida os resultados antigos. O Top do ranking não restringe o universo de vizinhos.
+- `src/lab.js`: análise de partidas contextual ao evento. Só mostra o acervo/modelo quando o evento é 3218 e não há restrição regional adicional; outros eventos exibem indisponibilidade. O filtro de mapa e data afeta o acervo, não a avaliação dos modelos, cujo escopo é informado na tela.
+- `ml/train.py`: Árvore/Random Forest e classificação KNN permanecem no experimento histórico avaliado abaixo. Não são utilizados para extrair estatísticas da API nem para classificar jogadores por similaridade.
+
+O código do modelo e os resultados foram preservados; o antigo laboratório foi reformulado como análise de partidas, sem alterar artificialmente suas métricas. Ainda não existe treinamento sob demanda para qualquer torneio. O usuário precisa distinguir a busca de vizinhos do produto e o classificador KNN do experimento histórico.
+
 ## Pergunta do experimento
 
 É possível classificar qual equipe vencerá um mapa utilizando apenas desempenho histórico anterior ao dia da série? A variável resposta é binária: A venceu (1), B venceu (0). A é a equipe de menor ID, para que a orientação não dependa do resultado. O ID nunca entra em X. A pergunta é condicional ao mapa conhecido; não prevemos escolha de mapas.

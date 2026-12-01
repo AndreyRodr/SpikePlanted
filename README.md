@@ -12,6 +12,7 @@ O deploy integrado ao GitHub permite alterar o código por commits e receber nov
 
 - `src/`: interface responsiva, filtros, gráficos, tabela e CSV.
 - `src/analytics.js`: transformação e ranking comentados.
+- `src/similarity.js`: jogadores semelhantes por distância euclidiana padronizada, no recorte atual (busca de K vizinhos, não classificação).
 - `api/stats.js`: rotas permitidas, validação, timeout e cache CDN de cinco minutos.
 - `test/`: testes de normalização, ordenação e contrato do servidor (rede simulada).
 - `api/events.js`: busca por nome de torneio na TheSpike.
@@ -28,7 +29,9 @@ Números ausentes são excluídos do ranking, não substituídos por zero. Taxas
 
 ## Parte acadêmica
 
-O laboratório em `/lab.html` publica um experimento real: classificação do vencedor de um mapa a partir de históricos anteriores ao dia da série. São 86 mapas do Champions 2024: 60 de treino e 26 de teste, separados por dias/séries. Árvore, Random Forest e KNN foram treinados com scikit-learn, com cinco folds temporais para seleção de parâmetros, Pipeline no KNN, baseline, matriz de confusão e métricas por classe. KNN foi selecionado na validação e obteve 50% de acurácia de teste: um resultado exploratório, não uma previsão confiável de temporadas futuras.
+A interface principal prioriza rankings e jogadores semelhantes no torneio/mapa/região consultados. A seção de análise de partidas (`/lab.html`, mantida para compatibilidade de links) recebe o evento selecionado e só apresenta o modelo histórico quando há cobertura validada. Outros eventos ou restrições regionais exibem indisponibilidade, sem reaproveitar resultados de outro recorte. Não há guia de apresentação/defesa no site; explicações extensas ficam em `docs/` e no código.
+
+O experimento preservado classifica o vencedor de mapas usando históricos anteriores ao dia da série. São 86 mapas do Champions 2024: 60 de treino e 26 de teste. Árvore, Random Forest e classificação KNN foram treinados com scikit-learn e cinco folds temporais. O KNN escolhido na validação obteve 50% de acurácia de teste. Não confundir esse classificador com a busca por vizinhos no dashboard, que não prevê rótulos nem possui uma acurácia de classificação. As métricas dos modelos avaliam todos os mapas de teste do evento; os filtros visuais de mapa/data só afetam o acervo.
 
 O acervo histórico permite filtrar mapas por data e mapa; agentes são agregados do torneio e não respondem ao filtro de data. A fonte tem 86 mapas nos resultados e 106 no resumo: o site evidencia essa divergência. Não confundimos snapshot histórico com consulta ao vivo.
 
