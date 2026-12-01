@@ -14,6 +14,11 @@ O deploy integrado ao GitHub permite alterar o código por commits e receber nov
 - `src/analytics.js`: transformação e ranking comentados.
 - `api/stats.js`: rotas permitidas, validação, timeout e cache CDN de cinco minutos.
 - `test/`: testes de normalização, ordenação e contrato do servidor (rede simulada).
+- `api/events.js`: busca por nome de torneio na TheSpike.
+- `ml/train.py`: experimento temporal comentado com Árvore, Random Forest e KNN.
+- `data/source.json`: snapshot real fornecido, preservado para reprodução.
+- `data/processed/`: base de features, relatório e acervo publicados.
+- `docs/METODOLOGIA.md`: justificativas, limites e roteiro para apresentação.
 
 ## Escopo e limitações
 
@@ -23,6 +28,10 @@ Números ausentes são excluídos do ranking, não substituídos por zero. Taxas
 
 ## Parte acadêmica
 
-Seleção, tratamento, transformação e interpretação são etapas do KDD. Rankings são análise descritiva, não mineração preditiva. Árvore de Decisão, Random Forest e KNN **ainda não implementados**: dependem da coleta detalhada, definição justificada de rótulos, divisão sem vazamento e avaliação. Essa migração preserva espaço para implementar modelos offline e publicar resultados verificáveis, sem treinar durante uma requisição web.
+O laboratório em `/lab.html` publica um experimento real: classificação do vencedor de um mapa a partir de históricos anteriores ao dia da série. São 86 mapas do Champions 2024: 60 de treino e 26 de teste, separados por dias/séries. Árvore, Random Forest e KNN foram treinados com scikit-learn, com cinco folds temporais para seleção de parâmetros, Pipeline no KNN, baseline, matriz de confusão e métricas por classe. KNN foi selecionado na validação e obteve 50% de acurácia de teste: um resultado exploratório, não uma previsão confiável de temporadas futuras.
+
+O acervo histórico permite filtrar mapas por data e mapa; agentes são agregados do torneio e não respondem ao filtro de data. A fonte tem 86 mapas nos resultados e 106 no resumo: o site evidencia essa divergência. Não confundimos snapshot histórico com consulta ao vivo.
+
+Para reproduzir: instale `ml/requirements.txt`, execute `python ml/train.py --source data/source.json` e `python -m unittest discover -s ml -p 'test_*.py'`. Depois `npm test` e `npm run build`. O treino não é executado na Vercel. Consulte `docs/METODOLOGIA.md` para detalhes e relação com as aulas.
 
 Antes de ampliar coleta pública: verificar termos de uso, limites e disponibilidade da fonte; não contornar bloqueios 401/403/429. Cache CDN não é um limitador global de requisições.

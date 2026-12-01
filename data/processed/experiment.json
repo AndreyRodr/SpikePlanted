@@ -1,0 +1,1408 @@
+{
+  "event_id": 3218,
+  "event": "VCT 2024 - Champions 2024",
+  "generated_at": "2026-12-01T18:20:32.478798+00:00",
+  "source_sha256": "f1556d2435d46fecfed067a416909207f630598345e55352a95bb83ad4da3b21",
+  "sklearn_version": "1.8.0",
+  "features": [
+    "win_rate_diff",
+    "round_share_diff",
+    "map_win_rate_diff",
+    "recent_form_diff",
+    "experience_diff",
+    "map_experience_diff"
+  ],
+  "labels": [
+    "B venceu",
+    "A venceu"
+  ],
+  "selected_model": "KNN",
+  "rows": 86,
+  "matches": 34,
+  "train_rows": 60,
+  "test_rows": 26,
+  "train_matches": 26,
+  "test_matches": 8,
+  "train_period": [
+    "2024-08-01",
+    "2024-08-16"
+  ],
+  "test_period": [
+    "2024-08-17",
+    "2024-08-25"
+  ],
+  "train_classes": {
+    "1": 35,
+    "0": 25
+  },
+  "test_classes": {
+    "0": 15,
+    "1": 11
+  },
+  "folds": [
+    {
+      "train_rows": 15,
+      "validation_rows": 9,
+      "train_end": "2024-08-03",
+      "validation_start": "2024-08-04"
+    },
+    {
+      "train_rows": 24,
+      "validation_rows": 10,
+      "train_end": "2024-08-06",
+      "validation_start": "2024-08-07"
+    },
+    {
+      "train_rows": 34,
+      "validation_rows": 9,
+      "train_end": "2024-08-08",
+      "validation_start": "2024-08-09"
+    },
+    {
+      "train_rows": 43,
+      "validation_rows": 9,
+      "train_end": "2024-08-10",
+      "validation_start": "2024-08-11"
+    },
+    {
+      "train_rows": 52,
+      "validation_rows": 8,
+      "train_end": "2024-08-14",
+      "validation_start": "2024-08-15"
+    }
+  ],
+  "rejected": {},
+  "audit": {
+    "maps_in_results": 86,
+    "maps_in_overview": 106,
+    "mismatch": true
+  },
+  "models": [
+    {
+      "name": "Árvore de Decisão",
+      "selected": false,
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 3
+      },
+      "cv_f1_macro": 0.35083333333333333,
+      "cv_std": 0.06435578192102608,
+      "train": {
+        "accuracy": 0.7333333333333333,
+        "f1_macro": 0.6825396825396826,
+        "confusion": [
+          [
+            10,
+            15
+          ],
+          [
+            1,
+            34
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 0.9090909090909091,
+            "recall": 0.4,
+            "f1-score": 0.5555555555555556,
+            "support": 25.0
+          },
+          "A venceu": {
+            "precision": 0.6938775510204082,
+            "recall": 0.9714285714285714,
+            "f1-score": 0.8095238095238095,
+            "support": 35.0
+          },
+          "accuracy": 0.7333333333333333,
+          "macro avg": {
+            "precision": 0.8014842300556586,
+            "recall": 0.6857142857142857,
+            "f1-score": 0.6825396825396826,
+            "support": 60.0
+          },
+          "weighted avg": {
+            "precision": 0.7835497835497836,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.7037037037037037,
+            "support": 60.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.4230769230769231,
+        "f1_macro": 0.2972972972972973,
+        "confusion": [
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 15.0
+          },
+          "A venceu": {
+            "precision": 0.4230769230769231,
+            "recall": 1.0,
+            "f1-score": 0.5945945945945946,
+            "support": 11.0
+          },
+          "accuracy": 0.4230769230769231,
+          "macro avg": {
+            "precision": 0.21153846153846154,
+            "recall": 0.5,
+            "f1-score": 0.2972972972972973,
+            "support": 26.0
+          },
+          "weighted avg": {
+            "precision": 0.1789940828402367,
+            "recall": 0.4230769230769231,
+            "f1-score": 0.2515592515592516,
+            "support": 26.0
+          }
+        }
+      },
+      "predictions": [
+        {
+          "match_id": 120891,
+          "map": "Haven",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120891,
+          "map": "Lotus",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120891,
+          "map": "Sunset",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120892,
+          "map": "Icebox",
+          "date": "2024-08-17",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120892,
+          "map": "Lotus",
+          "date": "2024-08-17",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Sunset",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Bind",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Lotus",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120897,
+          "map": "Abyss",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120897,
+          "map": "Sunset",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120897,
+          "map": "Icebox",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Icebox",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Lotus",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Abyss",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Haven",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Icebox",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Abyss",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Icebox",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Sunset",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Abyss",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Lotus",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Haven",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Sunset",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Lotus",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Bind",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Abyss",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        }
+      ],
+      "cv_candidates": [
+        {
+          "params": {
+            "max_depth": 2,
+            "min_samples_leaf": 3
+          },
+          "mean_f1": 0.2841666666666667,
+          "std_f1": 0.1557330336755108
+        },
+        {
+          "params": {
+            "max_depth": 2,
+            "min_samples_leaf": 6
+          },
+          "mean_f1": 0.30365384615384616,
+          "std_f1": 0.09605456412862863
+        },
+        {
+          "params": {
+            "max_depth": 3,
+            "min_samples_leaf": 3
+          },
+          "mean_f1": 0.35083333333333333,
+          "std_f1": 0.06435578192102608
+        },
+        {
+          "params": {
+            "max_depth": 3,
+            "min_samples_leaf": 6
+          },
+          "mean_f1": 0.30365384615384616,
+          "std_f1": 0.09605456412862863
+        },
+        {
+          "params": {
+            "max_depth": 5,
+            "min_samples_leaf": 3
+          },
+          "mean_f1": 0.2841666666666667,
+          "std_f1": 0.1557330336755108
+        },
+        {
+          "params": {
+            "max_depth": 5,
+            "min_samples_leaf": 6
+          },
+          "mean_f1": 0.30365384615384616,
+          "std_f1": 0.09605456412862863
+        }
+      ],
+      "importances": {
+        "win_rate_diff": 0.0,
+        "round_share_diff": 0.1832579185520361,
+        "map_win_rate_diff": 0.0,
+        "recent_form_diff": 0.0,
+        "experience_diff": 0.5030959752321982,
+        "map_experience_diff": 0.3136461062157657
+      },
+      "rules": "|--- experience_diff <= -0.203\n|   |--- map_experience_diff <= -0.347\n|   |   |--- round_share_diff <= 0.094\n|   |   |   |--- class: 1\n|   |   |--- round_share_diff >  0.094\n|   |   |   |--- class: 0\n|   |--- map_experience_diff >  -0.347\n|   |   |--- class: 0\n|--- experience_diff >  -0.203\n|   |--- experience_diff <= 0.144\n|   |   |--- map_experience_diff <= -0.549\n|   |   |   |--- class: 1\n|   |   |--- map_experience_diff >  -0.549\n|   |   |   |--- class: 1\n|   |--- experience_diff >  0.144\n|   |   |--- class: 1\n"
+    },
+    {
+      "name": "Random Forest",
+      "selected": false,
+      "params": {
+        "max_depth": 3,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "cv_f1_macro": 0.3375,
+      "cv_std": 0.09420721840708386,
+      "train": {
+        "accuracy": 0.7333333333333333,
+        "f1_macro": 0.6919127086007703,
+        "confusion": [
+          [
+            11,
+            14
+          ],
+          [
+            2,
+            33
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 0.8461538461538461,
+            "recall": 0.44,
+            "f1-score": 0.5789473684210527,
+            "support": 25.0
+          },
+          "A venceu": {
+            "precision": 0.7021276595744681,
+            "recall": 0.9428571428571428,
+            "f1-score": 0.8048780487804879,
+            "support": 35.0
+          },
+          "accuracy": 0.7333333333333333,
+          "macro avg": {
+            "precision": 0.7741407528641571,
+            "recall": 0.6914285714285714,
+            "f1-score": 0.6919127086007703,
+            "support": 60.0
+          },
+          "weighted avg": {
+            "precision": 0.7621385706492089,
+            "recall": 0.7333333333333333,
+            "f1-score": 0.7107402652973899,
+            "support": 60.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.5,
+        "f1_macro": 0.4319327731092437,
+        "confusion": [
+          [
+            2,
+            13
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 1.0,
+            "recall": 0.13333333333333333,
+            "f1-score": 0.23529411764705882,
+            "support": 15.0
+          },
+          "A venceu": {
+            "precision": 0.4583333333333333,
+            "recall": 1.0,
+            "f1-score": 0.6285714285714286,
+            "support": 11.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.7291666666666666,
+            "recall": 0.5666666666666667,
+            "f1-score": 0.4319327731092437,
+            "support": 26.0
+          },
+          "weighted avg": {
+            "precision": 0.7708333333333333,
+            "recall": 0.5,
+            "f1-score": 0.4016806722689076,
+            "support": 26.0
+          }
+        }
+      },
+      "predictions": [
+        {
+          "match_id": 120891,
+          "map": "Haven",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120891,
+          "map": "Lotus",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "match_id": 120891,
+          "map": "Sunset",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120892,
+          "map": "Icebox",
+          "date": "2024-08-17",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120892,
+          "map": "Lotus",
+          "date": "2024-08-17",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Sunset",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Bind",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Lotus",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120897,
+          "map": "Abyss",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120897,
+          "map": "Sunset",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "match_id": 120897,
+          "map": "Icebox",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Icebox",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Lotus",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Abyss",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Haven",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Icebox",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Abyss",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Icebox",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Sunset",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Abyss",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Lotus",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Haven",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Sunset",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Lotus",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Bind",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Abyss",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        }
+      ],
+      "cv_candidates": [
+        {
+          "params": {
+            "max_depth": 3,
+            "max_features": "sqrt",
+            "min_samples_leaf": 3
+          },
+          "mean_f1": 0.3375,
+          "std_f1": 0.09420721840708386
+        },
+        {
+          "params": {
+            "max_depth": 3,
+            "max_features": "sqrt",
+            "min_samples_leaf": 6
+          },
+          "mean_f1": 0.30365384615384616,
+          "std_f1": 0.09605456412862863
+        },
+        {
+          "params": {
+            "max_depth": 5,
+            "max_features": "sqrt",
+            "min_samples_leaf": 3
+          },
+          "mean_f1": 0.3375,
+          "std_f1": 0.09420721840708386
+        },
+        {
+          "params": {
+            "max_depth": 5,
+            "max_features": "sqrt",
+            "min_samples_leaf": 6
+          },
+          "mean_f1": 0.30365384615384616,
+          "std_f1": 0.09605456412862863
+        }
+      ],
+      "importances": {
+        "win_rate_diff": 0.1497920605729642,
+        "round_share_diff": 0.21687047249812375,
+        "map_win_rate_diff": 0.1079035005815052,
+        "recent_form_diff": 0.07726640539454235,
+        "experience_diff": 0.33222608635543877,
+        "map_experience_diff": 0.11594147459742561
+      }
+    },
+    {
+      "name": "KNN",
+      "selected": true,
+      "params": {
+        "kneighborsclassifier__n_neighbors": 1,
+        "kneighborsclassifier__p": 2,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      "cv_f1_macro": 0.3648884448884449,
+      "cv_std": 0.16008950138039935,
+      "train": {
+        "accuracy": 0.8,
+        "f1_macro": 0.7997775305895439,
+        "confusion": [
+          [
+            23,
+            2
+          ],
+          [
+            10,
+            25
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 0.696969696969697,
+            "recall": 0.92,
+            "f1-score": 0.7931034482758621,
+            "support": 25.0
+          },
+          "A venceu": {
+            "precision": 0.9259259259259259,
+            "recall": 0.7142857142857143,
+            "f1-score": 0.8064516129032258,
+            "support": 35.0
+          },
+          "accuracy": 0.8,
+          "macro avg": {
+            "precision": 0.8114478114478114,
+            "recall": 0.8171428571428572,
+            "f1-score": 0.7997775305895439,
+            "support": 60.0
+          },
+          "weighted avg": {
+            "precision": 0.8305274971941637,
+            "recall": 0.8,
+            "f1-score": 0.8008898776418242,
+            "support": 60.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.5,
+        "f1_macro": 0.49925925925925924,
+        "confusion": [
+          [
+            6,
+            9
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 0.6,
+            "recall": 0.4,
+            "f1-score": 0.48,
+            "support": 15.0
+          },
+          "A venceu": {
+            "precision": 0.4375,
+            "recall": 0.6363636363636364,
+            "f1-score": 0.5185185185185185,
+            "support": 11.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.51875,
+            "recall": 0.5181818181818182,
+            "f1-score": 0.49925925925925924,
+            "support": 26.0
+          },
+          "weighted avg": {
+            "precision": 0.53125,
+            "recall": 0.5,
+            "f1-score": 0.49629629629629624,
+            "support": 26.0
+          }
+        }
+      },
+      "predictions": [
+        {
+          "match_id": 120891,
+          "map": "Haven",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120891,
+          "map": "Lotus",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "match_id": 120891,
+          "map": "Sunset",
+          "date": "2024-08-17",
+          "team_a": "Sentinels",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "match_id": 120892,
+          "map": "Icebox",
+          "date": "2024-08-17",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120892,
+          "map": "Lotus",
+          "date": "2024-08-17",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Sunset",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 1,
+          "predicted": 0
+        },
+        {
+          "match_id": 120898,
+          "map": "Bind",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120898,
+          "map": "Lotus",
+          "date": "2024-08-18",
+          "team_a": "Sentinels",
+          "team_b": "Fnatic",
+          "actual": 1,
+          "predicted": 0
+        },
+        {
+          "match_id": 120897,
+          "map": "Abyss",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120897,
+          "map": "Sunset",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "match_id": 120897,
+          "map": "Icebox",
+          "date": "2024-08-18",
+          "team_a": "Kiwoom DRX",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Icebox",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120893,
+          "map": "Lotus",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "match_id": 120893,
+          "map": "Abyss",
+          "date": "2024-08-23",
+          "team_a": "Leviatán",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Haven",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 1,
+          "predicted": 0
+        },
+        {
+          "match_id": 120899,
+          "map": "Icebox",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120899,
+          "map": "Abyss",
+          "date": "2024-08-23",
+          "team_a": "Sentinels",
+          "team_b": "Team Heretics",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Icebox",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Sunset",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120900,
+          "map": "Abyss",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 0,
+          "predicted": 0
+        },
+        {
+          "match_id": 120900,
+          "map": "Lotus",
+          "date": "2024-08-24",
+          "team_a": "Team Heretics",
+          "team_b": "Leviatán",
+          "actual": 1,
+          "predicted": 0
+        },
+        {
+          "match_id": 120894,
+          "map": "Haven",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Sunset",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Lotus",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Bind",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 1,
+          "predicted": 1
+        },
+        {
+          "match_id": 120894,
+          "map": "Abyss",
+          "date": "2024-08-25",
+          "team_a": "Team Heretics",
+          "team_b": "EDward Gaming",
+          "actual": 0,
+          "predicted": 0
+        }
+      ],
+      "cv_candidates": [
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 1,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.3479653679653679,
+          "std_f1": 0.13905861633232156
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 1,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.3479653679653679,
+          "std_f1": 0.13905861633232156
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 1,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.3648884448884449,
+          "std_f1": 0.16008950138039935
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 1,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.3648884448884449,
+          "std_f1": 0.16008950138039935
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 3,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.29418414918414915,
+          "std_f1": 0.07788046233118329
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 3,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.3259373959373959,
+          "std_f1": 0.07536580803696037
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 3,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.3409373959373959,
+          "std_f1": 0.0655887425016068
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 3,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.3578205128205128,
+          "std_f1": 0.08923334803229081
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 5,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.29418414918414915,
+          "std_f1": 0.07788046233118329
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 5,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.3078205128205128,
+          "std_f1": 0.06119347745555258
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 5,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.3259373959373959,
+          "std_f1": 0.07536580803696037
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 5,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.33747585747585745,
+          "std_f1": 0.06678433914513977
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 7,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.25726495726495724,
+          "std_f1": 0.10278324167646677
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 7,
+            "kneighborsclassifier__p": 1,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.2778205128205128,
+          "std_f1": 0.10398977090240169
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 7,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "uniform"
+          },
+          "mean_f1": 0.2778205128205128,
+          "std_f1": 0.10398977090240169
+        },
+        {
+          "params": {
+            "kneighborsclassifier__n_neighbors": 7,
+            "kneighborsclassifier__p": 2,
+            "kneighborsclassifier__weights": "distance"
+          },
+          "mean_f1": 0.29593739593739593,
+          "std_f1": 0.117627585103613
+        }
+      ]
+    },
+    {
+      "name": "Baseline (classe majoritária)",
+      "selected": false,
+      "params": {
+        "strategy": "most_frequent"
+      },
+      "train": {
+        "accuracy": 0.5833333333333334,
+        "f1_macro": 0.3684210526315789,
+        "confusion": [
+          [
+            0,
+            25
+          ],
+          [
+            0,
+            35
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 25.0
+          },
+          "A venceu": {
+            "precision": 0.5833333333333334,
+            "recall": 1.0,
+            "f1-score": 0.7368421052631579,
+            "support": 35.0
+          },
+          "accuracy": 0.5833333333333334,
+          "macro avg": {
+            "precision": 0.2916666666666667,
+            "recall": 0.5,
+            "f1-score": 0.3684210526315789,
+            "support": 60.0
+          },
+          "weighted avg": {
+            "precision": 0.3402777777777778,
+            "recall": 0.5833333333333334,
+            "f1-score": 0.4298245614035087,
+            "support": 60.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.4230769230769231,
+        "f1_macro": 0.2972972972972973,
+        "confusion": [
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "classes": {
+          "B venceu": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 15.0
+          },
+          "A venceu": {
+            "precision": 0.4230769230769231,
+            "recall": 1.0,
+            "f1-score": 0.5945945945945946,
+            "support": 11.0
+          },
+          "accuracy": 0.4230769230769231,
+          "macro avg": {
+            "precision": 0.21153846153846154,
+            "recall": 0.5,
+            "f1-score": 0.2972972972972973,
+            "support": 26.0
+          },
+          "weighted avg": {
+            "precision": 0.1789940828402367,
+            "recall": 0.4230769230769231,
+            "f1-score": 0.2515592515592516,
+            "support": 26.0
+          }
+        }
+      }
+    }
+  ]
+}

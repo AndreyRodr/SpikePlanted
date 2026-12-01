@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import handler from '../api/events.js';
+const response=()=>({code:200,status(n){this.code=n;return this;},json(data){this.data=data;return this;},setHeader(){}});
+test('busca rejeita entradas vazias e métodos inválidos',async()=>{let r=response();await handler({method:'GET',url:'/?q=a'},r);assert.equal(r.code,400);r=response();await handler({method:'POST',url:'/?q=Americas'},r);assert.equal(r.code,405);});
+test('busca inclui apenas eventos e codifica a consulta',async()=>{const original=globalThis.fetch;try{globalThis.fetch=async url=>{assert.equal(url.searchParams.get('searchFor[]'),'event');return{ok:true,json:async()=>[{id:12,title:'VCT',type:'events'},{id:3,title:'Player',type:'players'}]};};const r=response();await handler({method:'GET',url:'/?q=Americas'},r);assert.deepEqual(r.data.events,[{id:12,title:'VCT'}]);}finally{globalThis.fetch=original;}});

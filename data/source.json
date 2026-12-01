@@ -1,0 +1,4017 @@
+{
+  "overview": {
+    "url": "https://api.thespike.gg/events/3218/stats/overview?language=br",
+    "dados": {
+      "id": 3218,
+      "title": "VCT 2024 - Champions 2024",
+      "slug": "vct-2024-champions-2024",
+      "description": "O evento final do Valorant Champions Tour, o circuito de torneios da Riot em 2024",
+      "groupFormatDescription": "August 1st - August 11th, 2024:\r\n\r\nFour Double-Elimination Format (GSL) Groups\r\nEach group has 4 teams\r\nAll matches are Bo3\r\nTop 2 teams from each group advance to the Playoffs\r\nDraw for Group Stage was done by Victoria & Ender live at the Los Angeles Riot Games Arena after the Americas Stage 2 Grand Final",
+      "playoffsFormatDescription": "August 14th - August 25th, 2024:\r\n\r\nDouble-Elimination bracket\r\nAll matches (excl. Lower Bracket Final and Grand Final) are Bo3\r\nLower Bracket Final and Grand Final are Bo5",
+      "darkLogoUrl": "https://cdn.thespike.gg/VCT%2520-%2520Challengers%2520-%2520GC%2F63067806d167d%20(1)_1742752515754.png",
+      "lightLogoUrl": "https://cdn.thespike.gg/VCT%2520-%2520Challengers%2520-%2520GC%2F63067806d167d%20(1)_1742752515754.png",
+      "accentColor": null,
+      "startDate": "2024-08-01",
+      "endDate": "2024-08-25",
+      "prizePool": 2250000,
+      "currency": "usd",
+      "country": "South Korea",
+      "countryCode": "kr",
+      "location": "COEX Artium, Seoul & INSPIRE Arena, Incheon",
+      "venue": "",
+      "status": "past",
+      "teamCount": 16,
+      "series": {
+        "id": 267,
+        "title": "VALORANT Champions Tour 2024",
+        "slug": "valorant-champions-tour-2024"
+      },
+      "hasPickem": false,
+      "agentCounts": [
+        {
+          "count": 107,
+          "title": "Omen",
+          "icon": "https://cdn.thespike.gg/agents%2Fomen_1591769923431.png",
+          "overallPickRate": "50.47",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "11.11",
+              "pickCount": 4,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "86.96",
+              "pickCount": 40,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "58.33",
+              "pickCount": 7,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "64.29",
+              "pickCount": 18,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "42.86",
+              "pickCount": 12,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "72.22",
+              "pickCount": 26,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 90,
+          "title": "Sova",
+          "icon": "https://cdn.thespike.gg/agents%2Fsova_1591769948706.png",
+          "overallPickRate": "42.45",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "66.67",
+              "pickCount": 8,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "57.14",
+              "pickCount": 16,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "82.14",
+              "pickCount": 23,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "84.62",
+              "pickCount": 22,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "58.33",
+              "pickCount": 21,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 86,
+          "title": "Viper",
+          "icon": "https://cdn.thespike.gg/agents%2Fviper_1591769954563.png",
+          "overallPickRate": "40.57",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "75.00",
+              "pickCount": 27,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "58.70",
+              "pickCount": 27,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "10.71",
+              "pickCount": 3,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "17.86",
+              "pickCount": 5,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "92.31",
+              "pickCount": 24,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 73,
+          "title": "Cypher",
+          "icon": "https://cdn.thespike.gg/agents%2Fcypher_1591769911674.png",
+          "overallPickRate": "34.43",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "13.89",
+              "pickCount": 5,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "15.22",
+              "pickCount": 7,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "25.00",
+              "pickCount": 3,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "50.00",
+              "pickCount": 14,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "64.29",
+              "pickCount": 18,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "72.22",
+              "pickCount": 26,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 70,
+          "title": "Raze",
+          "icon": "https://cdn.thespike.gg/agents%2Fraze_1591769934372.png",
+          "overallPickRate": "33.02",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "72.22",
+              "pickCount": 26,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "65.22",
+              "pickCount": 30,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "3.57",
+              "pickCount": 1,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "36.11",
+              "pickCount": 13,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 59,
+          "title": "Fade",
+          "icon": "https://cdn.thespike.gg/agents%2Ffade_1685969981829.png",
+          "overallPickRate": "27.83",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "52.78",
+              "pickCount": 19,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "78.26",
+              "pickCount": 36,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "3.57",
+              "pickCount": 1,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "8.33",
+              "pickCount": 3,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 56,
+          "title": "Killjoy",
+          "icon": "https://cdn.thespike.gg/agents%2Fkilljoy-thumb_1597648003087.png",
+          "overallPickRate": "26.42",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "45.65",
+              "pickCount": 21,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "33.33",
+              "pickCount": 4,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "14.29",
+              "pickCount": 4,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "10.71",
+              "pickCount": 3,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "92.31",
+              "pickCount": 24,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 50,
+          "title": "Jett",
+          "icon": "https://cdn.thespike.gg/agents%2Fjett_1591769918712.png",
+          "overallPickRate": "23.58",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "6.52",
+              "pickCount": 3,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "58.33",
+              "pickCount": 7,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "14.29",
+              "pickCount": 4,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "67.86",
+              "pickCount": 19,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "65.38",
+              "pickCount": 17,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 46,
+          "title": "Gekko",
+          "icon": "https://cdn.thespike.gg/agents%2Fgekko_1682936642680.png",
+          "overallPickRate": "21.70",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "61.11",
+              "pickCount": 22,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "4.35",
+              "pickCount": 2,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "3.57",
+              "pickCount": 1,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "25.00",
+              "pickCount": 7,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "38.46",
+              "pickCount": 10,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "11.11",
+              "pickCount": 4,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 41,
+          "title": "Breach",
+          "icon": "https://cdn.thespike.gg/agents%2Fbreach_1591769901176.png",
+          "overallPickRate": "19.34",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "28.26",
+              "pickCount": 13,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "42.86",
+              "pickCount": 12,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "44.44",
+              "pickCount": 16,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 37,
+          "title": "Neon",
+          "icon": "https://cdn.thespike.gg/agents%2Fneon_1641977227735.png",
+          "overallPickRate": "17.45",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "2.78",
+              "pickCount": 1,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "17.39",
+              "pickCount": 8,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "32.14",
+              "pickCount": 9,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "15.38",
+              "pickCount": 4,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "41.67",
+              "pickCount": 15,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 34,
+          "title": "KAY/O",
+          "icon": "https://cdn.thespike.gg/agents%2Fkayo_1625816973689.png",
+          "overallPickRate": "16.04",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "2.17",
+              "pickCount": 1,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "41.67",
+              "pickCount": 5,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "32.14",
+              "pickCount": 9,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "30.77",
+              "pickCount": 8,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "30.56",
+              "pickCount": 11,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 22,
+          "title": "Brimstone",
+          "icon": "https://cdn.thespike.gg/agents%2Fbrimstone_1591769906105.png",
+          "overallPickRate": "10.38",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "61.11",
+              "pickCount": 22,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 21,
+          "title": "Astra",
+          "icon": "https://cdn.thespike.gg/agents%2Fastra_1615807543378.png",
+          "overallPickRate": "9.91",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "11.11",
+              "pickCount": 4,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "2.17",
+              "pickCount": 1,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "50.00",
+              "pickCount": 14,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "5.56",
+              "pickCount": 2,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 13,
+          "title": "Skye",
+          "icon": "https://cdn.thespike.gg/agents%2Fskye_1603823288264.png",
+          "overallPickRate": "6.13",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "30.56",
+              "pickCount": 11,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "2.17",
+              "pickCount": 1,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "3.57",
+              "pickCount": 1,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 13,
+          "title": "Yoru",
+          "icon": "https://cdn.thespike.gg/agents%2Fyoru_1610920745143.png",
+          "overallPickRate": "6.13",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "11.11",
+              "pickCount": 4,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "14.29",
+              "pickCount": 4,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "17.86",
+              "pickCount": 5,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 12,
+          "title": "Harbor",
+          "icon": "https://cdn.thespike.gg/agents%2Fharbor_1685969986440.png",
+          "overallPickRate": "5.66",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "14.29",
+              "pickCount": 4,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "30.77",
+              "pickCount": 8,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 8,
+          "title": "Deadlock",
+          "icon": "https://cdn.thespike.gg/agents%2Fdeadlock_1687878399837.png",
+          "overallPickRate": "3.77",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "8.33",
+              "pickCount": 3,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "2.17",
+              "pickCount": 1,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "25.00",
+              "pickCount": 3,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "2.78",
+              "pickCount": 1,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 7,
+          "title": "Sage",
+          "icon": "https://cdn.thespike.gg/agents%2Fsage_1591769944208.png",
+          "overallPickRate": "3.30",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "8.33",
+              "pickCount": 1,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "3.57",
+              "pickCount": 1,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "11.54",
+              "pickCount": 3,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "5.56",
+              "pickCount": 2,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 7,
+          "title": "Clove",
+          "icon": "https://cdn.thespike.gg/agents%2Fclove_1711546619270.png",
+          "overallPickRate": "3.30",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "13.04",
+              "pickCount": 6,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "8.33",
+              "pickCount": 1,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 5,
+          "title": "Chamber",
+          "icon": "https://cdn.thespike.gg/agents%2Fchamber_1638003591042.png",
+          "overallPickRate": "2.36",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "5.56",
+              "pickCount": 2,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "6.52",
+              "pickCount": 3,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 2,
+          "title": "Iso",
+          "icon": "https://cdn.thespike.gg/agents%2Fiso_1701099228919.png",
+          "overallPickRate": "0.94",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "7.14",
+              "pickCount": 2,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        },
+        {
+          "count": 1,
+          "title": "Phoenix",
+          "icon": "https://cdn.thespike.gg/agents%2Fphoenix_1591769928069.png",
+          "overallPickRate": "0.47",
+          "maps": [
+            {
+              "mapId": 2,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            },
+            {
+              "mapId": 9,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 46
+            },
+            {
+              "mapId": 4,
+              "pickRate": "8.33",
+              "pickCount": 1,
+              "totalPickCount": 12
+            },
+            {
+              "mapId": 3,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 11,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 28
+            },
+            {
+              "mapId": 5,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 26
+            },
+            {
+              "mapId": 10,
+              "pickRate": "0",
+              "pickCount": 0,
+              "totalPickCount": 36
+            }
+          ]
+        }
+      ],
+      "maxAgentPicks": 212,
+      "mapCounts": [
+        {
+          "amount": 18,
+          "title": "Bind",
+          "id": 2
+        },
+        {
+          "amount": 23,
+          "title": "Lotus",
+          "id": 9
+        },
+        {
+          "amount": 6,
+          "title": "Ascent",
+          "id": 4
+        },
+        {
+          "amount": 14,
+          "title": "Haven",
+          "id": 3
+        },
+        {
+          "amount": 14,
+          "title": "Abyss",
+          "id": 11
+        },
+        {
+          "amount": 13,
+          "title": "Icebox",
+          "id": 5
+        },
+        {
+          "amount": 18,
+          "title": "Sunset",
+          "id": 10
+        }
+      ],
+      "totalMapCount": 106,
+      "weaponCounts": [
+        {
+          "amount": 8473,
+          "id": 13,
+          "title": "Vandal"
+        },
+        {
+          "amount": 2902,
+          "id": 12,
+          "title": "Phantom"
+        },
+        {
+          "amount": 1441,
+          "id": 1,
+          "title": "Classic"
+        },
+        {
+          "amount": 1371,
+          "id": 5,
+          "title": "Sheriff"
+        },
+        {
+          "amount": 1155,
+          "id": 4,
+          "title": "Ghost"
+        },
+        {
+          "amount": 669,
+          "id": 10,
+          "title": "Bulldog"
+        },
+        {
+          "amount": 669,
+          "id": 11,
+          "title": "Guardian"
+        },
+        {
+          "amount": 454,
+          "id": 15,
+          "title": "Operator"
+        },
+        {
+          "amount": 390,
+          "id": 6,
+          "title": "Stinger"
+        },
+        {
+          "amount": 258,
+          "id": 7,
+          "title": "Spectre"
+        },
+        {
+          "amount": 203,
+          "id": 17,
+          "title": "Odin"
+        },
+        {
+          "amount": 168,
+          "id": 23,
+          "title": "Outlaw"
+        },
+        {
+          "amount": 57,
+          "id": 9,
+          "title": "Judge"
+        },
+        {
+          "amount": 55,
+          "id": 3,
+          "title": "Frenzy"
+        },
+        {
+          "amount": 48,
+          "id": 14,
+          "title": "Marshal"
+        },
+        {
+          "amount": 36,
+          "id": 8,
+          "title": "Bucky"
+        },
+        {
+          "amount": 15,
+          "id": 2,
+          "title": "Shorty"
+        },
+        {
+          "amount": 6,
+          "id": 16,
+          "title": "Ares"
+        }
+      ],
+      "topPlayers": [
+        {
+          "id": 5652,
+          "nickname": "Derke",
+          "slug": "derke",
+          "playerRating": "1.24",
+          "totalMapCount": 14,
+          "country": "Finland",
+          "countryCode": "fi"
+        },
+        {
+          "id": 12559,
+          "nickname": "zekken",
+          "slug": "zekken",
+          "playerRating": "1.23",
+          "totalMapCount": 17,
+          "country": "United States",
+          "countryCode": "us"
+        },
+        {
+          "id": 42531,
+          "nickname": "Primmie",
+          "slug": "primmie",
+          "playerRating": "1.23",
+          "totalMapCount": 4,
+          "country": "Thailand",
+          "countryCode": "th"
+        },
+        {
+          "id": 2908,
+          "nickname": "keznit",
+          "slug": "keznit",
+          "playerRating": "1.23",
+          "totalMapCount": 8,
+          "country": "Chile",
+          "countryCode": "cl"
+        },
+        {
+          "id": 13241,
+          "nickname": "ZmjjKK",
+          "slug": "zmjjkk",
+          "playerRating": "1.20",
+          "totalMapCount": 21,
+          "country": "China",
+          "countryCode": "cn"
+        },
+        {
+          "id": 23528,
+          "nickname": "Meteor",
+          "slug": "meteor",
+          "playerRating": "1.18",
+          "totalMapCount": 7,
+          "country": "South Korea",
+          "countryCode": "kr"
+        },
+        {
+          "id": 2645,
+          "nickname": "trexx",
+          "slug": "trexx",
+          "playerRating": "1.18",
+          "totalMapCount": 7,
+          "country": "Russian Federation",
+          "countryCode": "ru"
+        },
+        {
+          "id": 265,
+          "nickname": "TenZ",
+          "slug": "tenz",
+          "playerRating": "1.16",
+          "totalMapCount": 17,
+          "country": "Canada",
+          "countryCode": "ca"
+        }
+      ],
+      "topTeams": [
+        {
+          "id": 2782,
+          "title": "EDward Gaming",
+          "slug": "edward-gaming",
+          "acs": "206.03",
+          "performanceScore": null,
+          "totalMapCount": 21,
+          "country": "China",
+          "countryCode": "cn"
+        },
+        {
+          "id": 2830,
+          "title": "KRÜ Esports",
+          "slug": "krU-esports",
+          "acs": "201.15",
+          "performanceScore": null,
+          "totalMapCount": 8,
+          "country": "Chile",
+          "countryCode": "cl"
+        },
+        {
+          "id": 531,
+          "title": "Fnatic",
+          "slug": "fnatic",
+          "acs": "199.79",
+          "performanceScore": null,
+          "totalMapCount": 14,
+          "country": "United Kingdom",
+          "countryCode": "gb"
+        },
+        {
+          "id": 2840,
+          "title": "Team Vitality",
+          "slug": "team-vitality",
+          "acs": "199.46",
+          "performanceScore": null,
+          "totalMapCount": 7,
+          "country": "France",
+          "countryCode": "fr"
+        },
+        {
+          "id": 12,
+          "title": "Sentinels",
+          "slug": "sentinels",
+          "acs": "198.61",
+          "performanceScore": null,
+          "totalMapCount": 17,
+          "country": "United States",
+          "countryCode": "us"
+        },
+        {
+          "id": 635,
+          "title": "Kiwoom DRX",
+          "slug": "kiwoom-drx",
+          "acs": "198.42",
+          "performanceScore": null,
+          "totalMapCount": 12,
+          "country": "South Korea",
+          "countryCode": "kr"
+        },
+        {
+          "id": 289,
+          "title": "Paper Rex",
+          "slug": "paper-rex",
+          "acs": "197.54",
+          "performanceScore": null,
+          "totalMapCount": 7,
+          "country": "Singapore",
+          "countryCode": "sg"
+        },
+        {
+          "id": 2436,
+          "title": "Leviatán",
+          "slug": "leviatan",
+          "acs": "197.53",
+          "performanceScore": null,
+          "totalMapCount": 18,
+          "country": "Argentina",
+          "countryCode": "ar"
+        }
+      ]
+    }
+  },
+  "results": {
+    "url": "https://api.thespike.gg/events/3218/results?language=br",
+    "dados": {
+      "id": 3218,
+      "title": "VCT 2024 - Champions 2024",
+      "slug": "vct-2024-champions-2024",
+      "description": "O evento final do Valorant Champions Tour, o circuito de torneios da Riot em 2024",
+      "groupFormatDescription": "August 1st - August 11th, 2024:\r\n\r\nFour Double-Elimination Format (GSL) Groups\r\nEach group has 4 teams\r\nAll matches are Bo3\r\nTop 2 teams from each group advance to the Playoffs\r\nDraw for Group Stage was done by Victoria & Ender live at the Los Angeles Riot Games Arena after the Americas Stage 2 Grand Final",
+      "playoffsFormatDescription": "August 14th - August 25th, 2024:\r\n\r\nDouble-Elimination bracket\r\nAll matches (excl. Lower Bracket Final and Grand Final) are Bo3\r\nLower Bracket Final and Grand Final are Bo5",
+      "darkLogoUrl": "https://cdn.thespike.gg/VCT%2520-%2520Challengers%2520-%2520GC%2F63067806d167d%20(1)_1742752515754.png",
+      "lightLogoUrl": "https://cdn.thespike.gg/VCT%2520-%2520Challengers%2520-%2520GC%2F63067806d167d%20(1)_1742752515754.png",
+      "accentColor": null,
+      "startDate": "2024-08-01",
+      "endDate": "2024-08-25",
+      "prizePool": 2250000,
+      "currency": "usd",
+      "country": "South Korea",
+      "countryCode": "kr",
+      "location": "COEX Artium, Seoul & INSPIRE Arena, Incheon",
+      "venue": "",
+      "status": "past",
+      "teamCount": 16,
+      "series": {
+        "id": 267,
+        "title": "VALORANT Champions Tour 2024",
+        "slug": "valorant-champions-tour-2024"
+      },
+      "hasPickem": false,
+      "results": [
+        {
+          "id": 120894,
+          "matchName": "Grande Final",
+          "bestOf": 5,
+          "startTime": "2024-08-25T07:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2782,
+              "title": "EDward Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_darkmode%20(1)_1733081772340.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_lightmode%20(1)_1733081772340.png",
+              "slug": "edward-gaming",
+              "score": 3,
+              "win": 1
+            },
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 2,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 6,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 757,
+                  "score": 4,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 11,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 757,
+                  "score": 9,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120900,
+          "matchName": "Final da Chave Inferior",
+          "bestOf": 5,
+          "startTime": "2024-08-24T07:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2436,
+              "title": "Leviatán",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "slug": "leviatan",
+              "score": 1,
+              "win": 0
+            },
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 3,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 2436,
+                  "score": 7,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 15,
+                  "win": 1
+                },
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 757,
+                  "score": 9,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2436,
+                  "score": 3,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120899,
+          "matchName": "Lower Bracket Round 3 of 4",
+          "bestOf": 3,
+          "startTime": "2024-08-23T10:45:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 12,
+              "title": "Sentinels",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "slug": "sentinels",
+              "score": 1,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 8,
+                  "win": 0
+                },
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 12,
+                  "score": 9,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 7,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120893,
+          "matchName": "Final da Chave Superior",
+          "bestOf": 3,
+          "startTime": "2024-08-23T07:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2782,
+              "title": "EDward Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_darkmode%20(1)_1733081772340.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_lightmode%20(1)_1733081772340.png",
+              "slug": "edward-gaming",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 2436,
+              "title": "Leviatán",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "slug": "leviatan",
+              "score": 1,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 14,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 16,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2436,
+                  "score": 4,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2436,
+                  "score": 11,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120897,
+          "matchName": "Lower Bracket Round 2 of 4",
+          "bestOf": 3,
+          "startTime": "2024-08-18T11:30:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 635,
+              "title": "Kiwoom DRX",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F255px-DRX_2023_darkmode%20(1)_1750695677048.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Alae%25202024%2Fthumbnail_DRX_color_1725441143810.png",
+              "slug": "kiwoom-drx",
+              "score": 1,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 757,
+                  "score": 5,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 635,
+                  "score": 5,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 635,
+                  "score": 10,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120898,
+          "matchName": "Lower Bracket Round 2 of 4",
+          "bestOf": 3,
+          "startTime": "2024-08-18T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 12,
+              "title": "Sentinels",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "slug": "sentinels",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 531,
+              "title": "Fnatic",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "slug": "fnatic",
+              "score": 1,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 531,
+                  "score": 11,
+                  "win": 0
+                },
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 531,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 531,
+                  "score": 6,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120892,
+          "matchName": "Semifinal da Chave Superior",
+          "bestOf": 3,
+          "startTime": "2024-08-17T11:15:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2436,
+              "title": "Leviatán",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "slug": "leviatan",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 2436,
+                  "score": 15,
+                  "win": 1
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 10,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120891,
+          "matchName": "Semifinal da Chave Superior",
+          "bestOf": 3,
+          "startTime": "2024-08-17T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 12,
+              "title": "Sentinels",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "slug": "sentinels",
+              "score": 1,
+              "win": 0
+            },
+            {
+              "id": 2782,
+              "title": "EDward Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_darkmode%20(1)_1733081772340.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_lightmode%20(1)_1733081772340.png",
+              "slug": "edward-gaming",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2782,
+                  "score": 9,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 12,
+                  "score": 9,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 12,
+                  "score": 6,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120896,
+          "matchName": "Lower Bracket Round 1 of 4",
+          "bestOf": 3,
+          "startTime": "2024-08-16T09:50:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 270,
+              "title": "G2 Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "slug": "g2-esports",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 531,
+              "title": "Fnatic",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "slug": "fnatic",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 270,
+                  "score": 3,
+                  "win": 0
+                },
+                {
+                  "teamId": 531,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 531,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 270,
+                  "score": 11,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120895,
+          "matchName": "Lower Bracket Round 1 of 4",
+          "bestOf": 3,
+          "startTime": "2024-08-16T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 635,
+              "title": "Kiwoom DRX",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F255px-DRX_2023_darkmode%20(1)_1750695677048.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Alae%25202024%2Fthumbnail_DRX_color_1725441143810.png",
+              "slug": "kiwoom-drx",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 18813,
+              "title": "Trace Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "slug": "trace-esports",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 18813,
+                  "score": 3,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 18813,
+                  "score": 5,
+                  "win": 0
+                },
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120890,
+          "matchName": "Quartas de Final da Chave Superior",
+          "bestOf": 3,
+          "startTime": "2024-08-15T10:35:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 531,
+              "title": "Fnatic",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "slug": "fnatic",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 531,
+                  "score": 3,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 14,
+                  "win": 1
+                },
+                {
+                  "teamId": 531,
+                  "score": 12,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120889,
+          "matchName": "Quartas de Final da Chave Superior",
+          "bestOf": 3,
+          "startTime": "2024-08-15T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 270,
+              "title": "G2 Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "slug": "g2-esports",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 2436,
+              "title": "Leviatán",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "slug": "leviatan",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 270,
+                  "score": 14,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 16,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 270,
+                  "score": 5,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120888,
+          "matchName": "Quartas de Final da Chave Superior",
+          "bestOf": 3,
+          "startTime": "2024-08-14T10:25:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 18813,
+              "title": "Trace Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "slug": "trace-esports",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 2782,
+              "title": "EDward Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_darkmode%20(1)_1733081772340.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_lightmode%20(1)_1733081772340.png",
+              "slug": "edward-gaming",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 18813,
+                  "score": 7,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 18813,
+                  "score": 10,
+                  "win": 0
+                },
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120887,
+          "matchName": "Quartas de Final da Chave Superior",
+          "bestOf": 3,
+          "startTime": "2024-08-14T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 635,
+              "title": "Kiwoom DRX",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F255px-DRX_2023_darkmode%20(1)_1750695677048.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Alae%25202024%2Fthumbnail_DRX_color_1725441143810.png",
+              "slug": "kiwoom-drx",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 12,
+              "title": "Sentinels",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "slug": "sentinels",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 0
+                },
+                {
+                  "teamId": 12,
+                  "score": 15,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 635,
+                  "score": 8,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120753,
+          "matchName": "Grupo D - Partida decisiva",
+          "bestOf": 3,
+          "startTime": "2024-08-11T10:15:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2782,
+              "title": "EDward Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_darkmode%20(1)_1733081772340.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_lightmode%20(1)_1733081772340.png",
+              "slug": "edward-gaming",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 289,
+              "title": "Paper Rex",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Paper_Rex_darkmode%20(1)_1747477916763.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Paper_Rex_lightmode%20(1)_1747477916762.png",
+              "slug": "paper-rex",
+              "score": 1,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 289,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2782,
+                  "score": 3,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 289,
+                  "score": 8,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 289,
+                  "score": 4,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120748,
+          "matchName": "Grupo C - Partida decisiva",
+          "bestOf": 3,
+          "startTime": "2024-08-11T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2436,
+              "title": "Leviatán",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "slug": "leviatan",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 2840,
+              "title": "Team Vitality",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Vitality_2023_darkmode_1730891332550.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Vitality_2023_lightmode_1730891349370.png",
+              "slug": "team-vitality",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 2840,
+                  "score": 12,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 14,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 2840,
+                  "score": 4,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120738,
+          "matchName": "Grupo A - Partida decisiva",
+          "bestOf": 3,
+          "startTime": "2024-08-10T10:15:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 531,
+              "title": "Fnatic",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "slug": "fnatic",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 2830,
+              "title": "KRÜ Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2FKRU_Esports_allmode_1740313644859.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2FKRU_Esports_allmode_1740313644859.png",
+              "slug": "krU-esports",
+              "score": 1,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 2830,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 531,
+                  "score": 11,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 2830,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 531,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 2830,
+                  "score": 5,
+                  "win": 0
+                },
+                {
+                  "teamId": 531,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120743,
+          "matchName": "Grupo B - Partida decisiva",
+          "bestOf": 3,
+          "startTime": "2024-08-10T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 17,
+              "title": "Gen.G Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Gen.G_Esports_darkmode_1741959129173.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Gen.G_Esports_lightmode_1741959129173.png",
+              "slug": "gen-g-esports",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 12,
+              "title": "Sentinels",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "slug": "sentinels",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 17,
+                  "score": 9,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 17,
+                  "score": 6,
+                  "win": 0
+                },
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120752,
+          "matchName": "Grupo D - Partida eliminatória",
+          "bestOf": 3,
+          "startTime": "2024-08-09T10:25:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 1011,
+              "title": "FUT Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffutbolist_newlogo_white_1615222215742.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffutbolist_newlogo_black_1615222209700.png",
+              "slug": "fut-esports",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 289,
+              "title": "Paper Rex",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Paper_Rex_darkmode%20(1)_1747477916763.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Paper_Rex_lightmode%20(1)_1747477916762.png",
+              "slug": "paper-rex",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 289,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 1011,
+                  "score": 11,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 1011,
+                  "score": 6,
+                  "win": 0
+                },
+                {
+                  "teamId": 289,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120747,
+          "matchName": "Grupo C - Partida eliminatória",
+          "bestOf": 3,
+          "startTime": "2024-08-09T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 13031,
+              "title": "TALON",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F190px-Talon_Esports_2019_allmode%20(1)_1736429153864.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F190px-Talon_Esports_2019_allmode%20(1)_1736429153864.png",
+              "slug": "talon",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 2840,
+              "title": "Team Vitality",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Vitality_2023_darkmode_1730891332550.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Vitality_2023_lightmode_1730891349370.png",
+              "slug": "team-vitality",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 2840,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 13031,
+                  "score": 6,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 2840,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 13031,
+                  "score": 8,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120737,
+          "matchName": "Grupo A - Partida eliminatória",
+          "bestOf": 3,
+          "startTime": "2024-08-08T10:10:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 17870,
+              "title": "Bilibili Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/Events%2520X%2F600px-Bilibili_Gaming_2021_allmode_1683031045084.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Events%2520X%2F600px-Bilibili_Gaming_2021_allmode_1683031045084.png",
+              "slug": "bilibili-gaming",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 2830,
+              "title": "KRÜ Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2FKRU_Esports_allmode_1740313644859.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2FKRU_Esports_allmode_1740313644859.png",
+              "slug": "krU-esports",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 17870,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 2830,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 17870,
+                  "score": 4,
+                  "win": 0
+                },
+                {
+                  "teamId": 2830,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120742,
+          "matchName": "Grupo B - Partida eliminatória",
+          "bestOf": 3,
+          "startTime": "2024-08-08T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 12,
+              "title": "Sentinels",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "slug": "sentinels",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 432,
+              "title": "FunPlus Phoenix",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2FFPX_new_logo_1609183318160.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2FFPX_new_logo_1609183318160.png",
+              "slug": "funplus-phoenix",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 432,
+                  "score": 8,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 432,
+                  "score": 5,
+                  "win": 0
+                },
+                {
+                  "teamId": 12,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120751,
+          "matchName": "Grupo D - Partida dos vencedores",
+          "bestOf": 3,
+          "startTime": "2024-08-07T11:15:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2782,
+              "title": "EDward Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_darkmode%20(1)_1733081772340.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_lightmode%20(1)_1733081772340.png",
+              "slug": "edward-gaming",
+              "score": 1,
+              "win": 0
+            },
+            {
+              "id": 270,
+              "title": "G2 Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "slug": "g2-esports",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 270,
+                  "score": 8,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 270,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2782,
+                  "score": 11,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 270,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2782,
+                  "score": 11,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120746,
+          "matchName": "Grupo C - Partida dos vencedores",
+          "bestOf": 3,
+          "startTime": "2024-08-07T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2436,
+              "title": "Leviatán",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "slug": "leviatan",
+              "score": 1,
+              "win": 0
+            },
+            {
+              "id": 18813,
+              "title": "Trace Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "slug": "trace-esports",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 18813,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 2436,
+                  "score": 10,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 18813,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Ascent",
+              "scores": [
+                {
+                  "teamId": 2436,
+                  "score": 5,
+                  "win": 0
+                },
+                {
+                  "teamId": 18813,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120736,
+          "matchName": "Grupo A - Partida dos vencedores",
+          "bestOf": 3,
+          "startTime": "2024-08-06T11:35:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 531,
+              "title": "Fnatic",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "slug": "fnatic",
+              "score": 0,
+              "win": 0
+            },
+            {
+              "id": 635,
+              "title": "Kiwoom DRX",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F255px-DRX_2023_darkmode%20(1)_1750695677048.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Alae%25202024%2Fthumbnail_DRX_color_1725441143810.png",
+              "slug": "kiwoom-drx",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 531,
+                  "score": 11,
+                  "win": 0
+                },
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 531,
+                  "score": 6,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120741,
+          "matchName": "Grupo B - Partida dos vencedores",
+          "bestOf": 3,
+          "startTime": "2024-08-06T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 17,
+              "title": "Gen.G Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Gen.G_Esports_darkmode_1741959129173.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Gen.G_Esports_lightmode_1741959129173.png",
+              "slug": "gen-g-esports",
+              "score": 1,
+              "win": 0
+            },
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 17,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 757,
+                  "score": 11,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 17,
+                  "score": 11,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 17,
+                  "score": 10,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120749,
+          "matchName": "Grupo D - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-04T10:15:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2782,
+              "title": "EDward Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_darkmode%20(1)_1733081772340.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/JJ%25205%2F190px-EDward_Gaming_2017_lightmode%20(1)_1733081772340.png",
+              "slug": "edward-gaming",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 1011,
+              "title": "FUT Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffutbolist_newlogo_white_1615222215742.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffutbolist_newlogo_black_1615222209700.png",
+              "slug": "fut-esports",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 1011,
+                  "score": 9,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 2782,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 1011,
+                  "score": 10,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120750,
+          "matchName": "Grupo D - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-04T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 270,
+              "title": "G2 Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2FG2_Esports_2020_lightmode_1740397764968.png",
+              "slug": "g2-esports",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 289,
+              "title": "Paper Rex",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Paper_Rex_darkmode%20(1)_1747477916763.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Paper_Rex_lightmode%20(1)_1747477916762.png",
+              "slug": "paper-rex",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Icebox",
+              "scores": [
+                {
+                  "teamId": 270,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 289,
+                  "score": 8,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 289,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 270,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120745,
+          "matchName": "Grupo C - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-03T10:30:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2840,
+              "title": "Team Vitality",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Vitality_2023_darkmode_1730891332550.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Vitality_2023_lightmode_1730891349370.png",
+              "slug": "team-vitality",
+              "score": 1,
+              "win": 0
+            },
+            {
+              "id": 18813,
+              "title": "Trace Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/FGC%2F179px-Trace_Esports_2023_lightmode_1682666304921.png",
+              "slug": "trace-esports",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Ascent",
+              "scores": [
+                {
+                  "teamId": 18813,
+                  "score": 15,
+                  "win": 1
+                },
+                {
+                  "teamId": 2840,
+                  "score": 13,
+                  "win": 0
+                }
+              ]
+            },
+            {
+              "title": "Sunset",
+              "scores": [
+                {
+                  "teamId": 18813,
+                  "score": 7,
+                  "win": 0
+                },
+                {
+                  "teamId": 2840,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 2840,
+                  "score": 7,
+                  "win": 0
+                },
+                {
+                  "teamId": 18813,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120744,
+          "matchName": "Grupo C - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-03T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 2436,
+              "title": "Leviatán",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F272px-Leviat%C3%A1n_allmode_1740313752524.png",
+              "slug": "leviatan",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 13031,
+              "title": "TALON",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F190px-Talon_Esports_2019_allmode%20(1)_1736429153864.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F190px-Talon_Esports_2019_allmode%20(1)_1736429153864.png",
+              "slug": "talon",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 13031,
+                  "score": 11,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Ascent",
+              "scores": [
+                {
+                  "teamId": 13031,
+                  "score": 8,
+                  "win": 0
+                },
+                {
+                  "teamId": 2436,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120734,
+          "matchName": "Grupo A - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-02T11:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 531,
+              "title": "Fnatic",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%25202%2Ffnatic_1612375505713.png",
+              "slug": "fnatic",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 17870,
+              "title": "Bilibili Gaming",
+              "darkLogoUrl": "https://cdn.thespike.gg/Events%2520X%2F600px-Bilibili_Gaming_2021_allmode_1683031045084.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Events%2520X%2F600px-Bilibili_Gaming_2021_allmode_1683031045084.png",
+              "slug": "bilibili-gaming",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 17870,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 531,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 17870,
+                  "score": 4,
+                  "win": 0
+                },
+                {
+                  "teamId": 531,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120735,
+          "matchName": "Grupo A - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-02T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 635,
+              "title": "Kiwoom DRX",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F255px-DRX_2023_darkmode%20(1)_1750695677048.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Alae%25202024%2Fthumbnail_DRX_color_1725441143810.png",
+              "slug": "kiwoom-drx",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 2830,
+              "title": "KRÜ Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2FKRU_Esports_allmode_1740313644859.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2FKRU_Esports_allmode_1740313644859.png",
+              "slug": "krU-esports",
+              "score": 1,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 635,
+                  "score": 2,
+                  "win": 0
+                },
+                {
+                  "teamId": 2830,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 2830,
+                  "score": 6,
+                  "win": 0
+                },
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 2830,
+                  "score": 6,
+                  "win": 0
+                },
+                {
+                  "teamId": 635,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120740,
+          "matchName": "Grupo B - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-01T10:20:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 432,
+              "title": "FunPlus Phoenix",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2FFPX_new_logo_1609183318160.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2FFPX_new_logo_1609183318160.png",
+              "slug": "funplus-phoenix",
+              "score": 1,
+              "win": 0
+            },
+            {
+              "id": 757,
+              "title": "Team Heretics",
+              "darkLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/salah%2F600px-Team_Heretics_2022_allmode_1730329072801.png",
+              "slug": "team-heretics",
+              "score": 2,
+              "win": 1
+            }
+          ],
+          "maps": [
+            {
+              "title": "Abyss",
+              "scores": [
+                {
+                  "teamId": 432,
+                  "score": 12,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 14,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Bind",
+              "scores": [
+                {
+                  "teamId": 757,
+                  "score": 9,
+                  "win": 0
+                },
+                {
+                  "teamId": 432,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Lotus",
+              "scores": [
+                {
+                  "teamId": 432,
+                  "score": 13,
+                  "win": 0
+                },
+                {
+                  "teamId": 757,
+                  "score": 15,
+                  "win": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 120739,
+          "matchName": "Grupo B - Partida de abertura",
+          "bestOf": 3,
+          "startTime": "2024-08-01T08:00:00+00:00",
+          "isFinished": 1,
+          "eventName": "VCT 2024 - Champions 2024",
+          "eventCountryTitle": "South Korea",
+          "eventCountryFlag": "kr",
+          "seriesName": "VALORANT Champions Tour 2024",
+          "regionId": 3,
+          "eventId": 3218,
+          "forfeitTeamId": null,
+          "teams": [
+            {
+              "id": 17,
+              "title": "Gen.G Esports",
+              "darkLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Gen.G_Esports_darkmode_1741959129173.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/weasel%2F285px-Gen.G_Esports_lightmode_1741959129173.png",
+              "slug": "gen-g-esports",
+              "score": 2,
+              "win": 1
+            },
+            {
+              "id": 12,
+              "title": "Sentinels",
+              "darkLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "lightLogoUrl": "https://cdn.thespike.gg/Teams%2Fsentinelslogo_1595646784571.png",
+              "slug": "sentinels",
+              "score": 0,
+              "win": 0
+            }
+          ],
+          "maps": [
+            {
+              "title": "Haven",
+              "scores": [
+                {
+                  "teamId": 12,
+                  "score": 8,
+                  "win": 0
+                },
+                {
+                  "teamId": 17,
+                  "score": 13,
+                  "win": 1
+                }
+              ]
+            },
+            {
+              "title": "Ascent",
+              "scores": [
+                {
+                  "teamId": 17,
+                  "score": 13,
+                  "win": 1
+                },
+                {
+                  "teamId": 12,
+                  "score": 7,
+                  "win": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2484 @@
+{
+  "event_id": 3218,
+  "event": "VCT 2024 - Champions 2024",
+  "source_url": "https://api.thespike.gg/events/3218/results?language=br",
+  "source_sha256": "f1556d2435d46fecfed067a416909207f630598345e55352a95bb83ad4da3b21",
+  "period": [
+    "2024-08-01",
+    "2024-08-25"
+  ],
+  "maps": [
+    {
+      "match_id": 120739,
+      "map_index": 0,
+      "date": "2024-08-01T08:00:00+00:00",
+      "day": "2024-08-01",
+      "map": "Haven",
+      "a": 12,
+      "b": 17,
+      "team_a": "Sentinels",
+      "team_b": "Gen.G Esports",
+      "score_a": 8.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120739,
+      "map_index": 1,
+      "date": "2024-08-01T08:00:00+00:00",
+      "day": "2024-08-01",
+      "map": "Ascent",
+      "a": 12,
+      "b": 17,
+      "team_a": "Sentinels",
+      "team_b": "Gen.G Esports",
+      "score_a": 7.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120740,
+      "map_index": 0,
+      "date": "2024-08-01T10:20:00+00:00",
+      "day": "2024-08-01",
+      "map": "Abyss",
+      "a": 432,
+      "b": 757,
+      "team_a": "FunPlus Phoenix",
+      "team_b": "Team Heretics",
+      "score_a": 12.0,
+      "score_b": 14.0,
+      "target": 0
+    },
+    {
+      "match_id": 120740,
+      "map_index": 1,
+      "date": "2024-08-01T10:20:00+00:00",
+      "day": "2024-08-01",
+      "map": "Bind",
+      "a": 432,
+      "b": 757,
+      "team_a": "FunPlus Phoenix",
+      "team_b": "Team Heretics",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120740,
+      "map_index": 2,
+      "date": "2024-08-01T10:20:00+00:00",
+      "day": "2024-08-01",
+      "map": "Lotus",
+      "a": 432,
+      "b": 757,
+      "team_a": "FunPlus Phoenix",
+      "team_b": "Team Heretics",
+      "score_a": 13.0,
+      "score_b": 15.0,
+      "target": 0
+    },
+    {
+      "match_id": 120735,
+      "map_index": 0,
+      "date": "2024-08-02T08:00:00+00:00",
+      "day": "2024-08-02",
+      "map": "Haven",
+      "a": 635,
+      "b": 2830,
+      "team_a": "Kiwoom DRX",
+      "team_b": "KRÜ Esports",
+      "score_a": 2.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120735,
+      "map_index": 1,
+      "date": "2024-08-02T08:00:00+00:00",
+      "day": "2024-08-02",
+      "map": "Abyss",
+      "a": 635,
+      "b": 2830,
+      "team_a": "Kiwoom DRX",
+      "team_b": "KRÜ Esports",
+      "score_a": 13.0,
+      "score_b": 6.0,
+      "target": 1
+    },
+    {
+      "match_id": 120735,
+      "map_index": 2,
+      "date": "2024-08-02T08:00:00+00:00",
+      "day": "2024-08-02",
+      "map": "Bind",
+      "a": 635,
+      "b": 2830,
+      "team_a": "Kiwoom DRX",
+      "team_b": "KRÜ Esports",
+      "score_a": 13.0,
+      "score_b": 6.0,
+      "target": 1
+    },
+    {
+      "match_id": 120734,
+      "map_index": 0,
+      "date": "2024-08-02T11:00:00+00:00",
+      "day": "2024-08-02",
+      "map": "Bind",
+      "a": 531,
+      "b": 17870,
+      "team_a": "Fnatic",
+      "team_b": "Bilibili Gaming",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120734,
+      "map_index": 1,
+      "date": "2024-08-02T11:00:00+00:00",
+      "day": "2024-08-02",
+      "map": "Lotus",
+      "a": 531,
+      "b": 17870,
+      "team_a": "Fnatic",
+      "team_b": "Bilibili Gaming",
+      "score_a": 13.0,
+      "score_b": 4.0,
+      "target": 1
+    },
+    {
+      "match_id": 120744,
+      "map_index": 0,
+      "date": "2024-08-03T08:00:00+00:00",
+      "day": "2024-08-03",
+      "map": "Bind",
+      "a": 2436,
+      "b": 13031,
+      "team_a": "Leviatán",
+      "team_b": "TALON",
+      "score_a": 13.0,
+      "score_b": 11.0,
+      "target": 1
+    },
+    {
+      "match_id": 120744,
+      "map_index": 1,
+      "date": "2024-08-03T08:00:00+00:00",
+      "day": "2024-08-03",
+      "map": "Ascent",
+      "a": 2436,
+      "b": 13031,
+      "team_a": "Leviatán",
+      "team_b": "TALON",
+      "score_a": 13.0,
+      "score_b": 8.0,
+      "target": 1
+    },
+    {
+      "match_id": 120745,
+      "map_index": 0,
+      "date": "2024-08-03T10:30:00+00:00",
+      "day": "2024-08-03",
+      "map": "Ascent",
+      "a": 2840,
+      "b": 18813,
+      "team_a": "Team Vitality",
+      "team_b": "Trace Esports",
+      "score_a": 13.0,
+      "score_b": 15.0,
+      "target": 0
+    },
+    {
+      "match_id": 120745,
+      "map_index": 1,
+      "date": "2024-08-03T10:30:00+00:00",
+      "day": "2024-08-03",
+      "map": "Sunset",
+      "a": 2840,
+      "b": 18813,
+      "team_a": "Team Vitality",
+      "team_b": "Trace Esports",
+      "score_a": 13.0,
+      "score_b": 7.0,
+      "target": 1
+    },
+    {
+      "match_id": 120745,
+      "map_index": 2,
+      "date": "2024-08-03T10:30:00+00:00",
+      "day": "2024-08-03",
+      "map": "Bind",
+      "a": 2840,
+      "b": 18813,
+      "team_a": "Team Vitality",
+      "team_b": "Trace Esports",
+      "score_a": 7.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120750,
+      "map_index": 0,
+      "date": "2024-08-04T08:00:00+00:00",
+      "day": "2024-08-04",
+      "map": "Icebox",
+      "a": 270,
+      "b": 289,
+      "team_a": "G2 Esports",
+      "team_b": "Paper Rex",
+      "score_a": 13.0,
+      "score_b": 8.0,
+      "target": 1
+    },
+    {
+      "match_id": 120750,
+      "map_index": 1,
+      "date": "2024-08-04T08:00:00+00:00",
+      "day": "2024-08-04",
+      "map": "Lotus",
+      "a": 270,
+      "b": 289,
+      "team_a": "G2 Esports",
+      "team_b": "Paper Rex",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120749,
+      "map_index": 0,
+      "date": "2024-08-04T10:15:00+00:00",
+      "day": "2024-08-04",
+      "map": "Lotus",
+      "a": 1011,
+      "b": 2782,
+      "team_a": "FUT Esports",
+      "team_b": "EDward Gaming",
+      "score_a": 9.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120749,
+      "map_index": 1,
+      "date": "2024-08-04T10:15:00+00:00",
+      "day": "2024-08-04",
+      "map": "Bind",
+      "a": 1011,
+      "b": 2782,
+      "team_a": "FUT Esports",
+      "team_b": "EDward Gaming",
+      "score_a": 10.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120741,
+      "map_index": 0,
+      "date": "2024-08-06T08:00:00+00:00",
+      "day": "2024-08-06",
+      "map": "Abyss",
+      "a": 17,
+      "b": 757,
+      "team_a": "Gen.G Esports",
+      "team_b": "Team Heretics",
+      "score_a": 13.0,
+      "score_b": 11.0,
+      "target": 1
+    },
+    {
+      "match_id": 120741,
+      "map_index": 1,
+      "date": "2024-08-06T08:00:00+00:00",
+      "day": "2024-08-06",
+      "map": "Lotus",
+      "a": 17,
+      "b": 757,
+      "team_a": "Gen.G Esports",
+      "team_b": "Team Heretics",
+      "score_a": 11.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120741,
+      "map_index": 2,
+      "date": "2024-08-06T08:00:00+00:00",
+      "day": "2024-08-06",
+      "map": "Bind",
+      "a": 17,
+      "b": 757,
+      "team_a": "Gen.G Esports",
+      "team_b": "Team Heretics",
+      "score_a": 10.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120736,
+      "map_index": 0,
+      "date": "2024-08-06T11:35:00+00:00",
+      "day": "2024-08-06",
+      "map": "Abyss",
+      "a": 531,
+      "b": 635,
+      "team_a": "Fnatic",
+      "team_b": "Kiwoom DRX",
+      "score_a": 11.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120736,
+      "map_index": 1,
+      "date": "2024-08-06T11:35:00+00:00",
+      "day": "2024-08-06",
+      "map": "Lotus",
+      "a": 531,
+      "b": 635,
+      "team_a": "Fnatic",
+      "team_b": "Kiwoom DRX",
+      "score_a": 6.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120746,
+      "map_index": 0,
+      "date": "2024-08-07T08:00:00+00:00",
+      "day": "2024-08-07",
+      "map": "Bind",
+      "a": 2436,
+      "b": 18813,
+      "team_a": "Leviatán",
+      "team_b": "Trace Esports",
+      "score_a": 10.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120746,
+      "map_index": 1,
+      "date": "2024-08-07T08:00:00+00:00",
+      "day": "2024-08-07",
+      "map": "Sunset",
+      "a": 2436,
+      "b": 18813,
+      "team_a": "Leviatán",
+      "team_b": "Trace Esports",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120746,
+      "map_index": 2,
+      "date": "2024-08-07T08:00:00+00:00",
+      "day": "2024-08-07",
+      "map": "Ascent",
+      "a": 2436,
+      "b": 18813,
+      "team_a": "Leviatán",
+      "team_b": "Trace Esports",
+      "score_a": 5.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120751,
+      "map_index": 0,
+      "date": "2024-08-07T11:15:00+00:00",
+      "day": "2024-08-07",
+      "map": "Icebox",
+      "a": 270,
+      "b": 2782,
+      "team_a": "G2 Esports",
+      "team_b": "EDward Gaming",
+      "score_a": 8.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120751,
+      "map_index": 1,
+      "date": "2024-08-07T11:15:00+00:00",
+      "day": "2024-08-07",
+      "map": "Haven",
+      "a": 270,
+      "b": 2782,
+      "team_a": "G2 Esports",
+      "team_b": "EDward Gaming",
+      "score_a": 13.0,
+      "score_b": 11.0,
+      "target": 1
+    },
+    {
+      "match_id": 120751,
+      "map_index": 2,
+      "date": "2024-08-07T11:15:00+00:00",
+      "day": "2024-08-07",
+      "map": "Bind",
+      "a": 270,
+      "b": 2782,
+      "team_a": "G2 Esports",
+      "team_b": "EDward Gaming",
+      "score_a": 13.0,
+      "score_b": 11.0,
+      "target": 1
+    },
+    {
+      "match_id": 120742,
+      "map_index": 0,
+      "date": "2024-08-08T08:00:00+00:00",
+      "day": "2024-08-08",
+      "map": "Bind",
+      "a": 12,
+      "b": 432,
+      "team_a": "Sentinels",
+      "team_b": "FunPlus Phoenix",
+      "score_a": 13.0,
+      "score_b": 8.0,
+      "target": 1
+    },
+    {
+      "match_id": 120742,
+      "map_index": 1,
+      "date": "2024-08-08T08:00:00+00:00",
+      "day": "2024-08-08",
+      "map": "Lotus",
+      "a": 12,
+      "b": 432,
+      "team_a": "Sentinels",
+      "team_b": "FunPlus Phoenix",
+      "score_a": 13.0,
+      "score_b": 5.0,
+      "target": 1
+    },
+    {
+      "match_id": 120737,
+      "map_index": 0,
+      "date": "2024-08-08T10:10:00+00:00",
+      "day": "2024-08-08",
+      "map": "Lotus",
+      "a": 2830,
+      "b": 17870,
+      "team_a": "KRÜ Esports",
+      "team_b": "Bilibili Gaming",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120737,
+      "map_index": 1,
+      "date": "2024-08-08T10:10:00+00:00",
+      "day": "2024-08-08",
+      "map": "Icebox",
+      "a": 2830,
+      "b": 17870,
+      "team_a": "KRÜ Esports",
+      "team_b": "Bilibili Gaming",
+      "score_a": 13.0,
+      "score_b": 4.0,
+      "target": 1
+    },
+    {
+      "match_id": 120747,
+      "map_index": 0,
+      "date": "2024-08-09T08:00:00+00:00",
+      "day": "2024-08-09",
+      "map": "Lotus",
+      "a": 2840,
+      "b": 13031,
+      "team_a": "Team Vitality",
+      "team_b": "TALON",
+      "score_a": 13.0,
+      "score_b": 6.0,
+      "target": 1
+    },
+    {
+      "match_id": 120747,
+      "map_index": 1,
+      "date": "2024-08-09T08:00:00+00:00",
+      "day": "2024-08-09",
+      "map": "Sunset",
+      "a": 2840,
+      "b": 13031,
+      "team_a": "Team Vitality",
+      "team_b": "TALON",
+      "score_a": 13.0,
+      "score_b": 8.0,
+      "target": 1
+    },
+    {
+      "match_id": 120752,
+      "map_index": 0,
+      "date": "2024-08-09T10:25:00+00:00",
+      "day": "2024-08-09",
+      "map": "Sunset",
+      "a": 289,
+      "b": 1011,
+      "team_a": "Paper Rex",
+      "team_b": "FUT Esports",
+      "score_a": 13.0,
+      "score_b": 11.0,
+      "target": 1
+    },
+    {
+      "match_id": 120752,
+      "map_index": 1,
+      "date": "2024-08-09T10:25:00+00:00",
+      "day": "2024-08-09",
+      "map": "Bind",
+      "a": 289,
+      "b": 1011,
+      "team_a": "Paper Rex",
+      "team_b": "FUT Esports",
+      "score_a": 13.0,
+      "score_b": 6.0,
+      "target": 1
+    },
+    {
+      "match_id": 120743,
+      "map_index": 0,
+      "date": "2024-08-10T08:00:00+00:00",
+      "day": "2024-08-10",
+      "map": "Lotus",
+      "a": 12,
+      "b": 17,
+      "team_a": "Sentinels",
+      "team_b": "Gen.G Esports",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120743,
+      "map_index": 1,
+      "date": "2024-08-10T08:00:00+00:00",
+      "day": "2024-08-10",
+      "map": "Icebox",
+      "a": 12,
+      "b": 17,
+      "team_a": "Sentinels",
+      "team_b": "Gen.G Esports",
+      "score_a": 13.0,
+      "score_b": 6.0,
+      "target": 1
+    },
+    {
+      "match_id": 120738,
+      "map_index": 0,
+      "date": "2024-08-10T10:15:00+00:00",
+      "day": "2024-08-10",
+      "map": "Sunset",
+      "a": 531,
+      "b": 2830,
+      "team_a": "Fnatic",
+      "team_b": "KRÜ Esports",
+      "score_a": 11.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120738,
+      "map_index": 1,
+      "date": "2024-08-10T10:15:00+00:00",
+      "day": "2024-08-10",
+      "map": "Haven",
+      "a": 531,
+      "b": 2830,
+      "team_a": "Fnatic",
+      "team_b": "KRÜ Esports",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120738,
+      "map_index": 2,
+      "date": "2024-08-10T10:15:00+00:00",
+      "day": "2024-08-10",
+      "map": "Lotus",
+      "a": 531,
+      "b": 2830,
+      "team_a": "Fnatic",
+      "team_b": "KRÜ Esports",
+      "score_a": 13.0,
+      "score_b": 5.0,
+      "target": 1
+    },
+    {
+      "match_id": 120748,
+      "map_index": 0,
+      "date": "2024-08-11T08:00:00+00:00",
+      "day": "2024-08-11",
+      "map": "Icebox",
+      "a": 2436,
+      "b": 2840,
+      "team_a": "Leviatán",
+      "team_b": "Team Vitality",
+      "score_a": 14.0,
+      "score_b": 12.0,
+      "target": 1
+    },
+    {
+      "match_id": 120748,
+      "map_index": 1,
+      "date": "2024-08-11T08:00:00+00:00",
+      "day": "2024-08-11",
+      "map": "Sunset",
+      "a": 2436,
+      "b": 2840,
+      "team_a": "Leviatán",
+      "team_b": "Team Vitality",
+      "score_a": 13.0,
+      "score_b": 4.0,
+      "target": 1
+    },
+    {
+      "match_id": 120753,
+      "map_index": 0,
+      "date": "2024-08-11T10:15:00+00:00",
+      "day": "2024-08-11",
+      "map": "Icebox",
+      "a": 289,
+      "b": 2782,
+      "team_a": "Paper Rex",
+      "team_b": "EDward Gaming",
+      "score_a": 13.0,
+      "score_b": 3.0,
+      "target": 1
+    },
+    {
+      "match_id": 120753,
+      "map_index": 1,
+      "date": "2024-08-11T10:15:00+00:00",
+      "day": "2024-08-11",
+      "map": "Sunset",
+      "a": 289,
+      "b": 2782,
+      "team_a": "Paper Rex",
+      "team_b": "EDward Gaming",
+      "score_a": 8.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120753,
+      "map_index": 2,
+      "date": "2024-08-11T10:15:00+00:00",
+      "day": "2024-08-11",
+      "map": "Lotus",
+      "a": 289,
+      "b": 2782,
+      "team_a": "Paper Rex",
+      "team_b": "EDward Gaming",
+      "score_a": 4.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120887,
+      "map_index": 0,
+      "date": "2024-08-14T08:00:00+00:00",
+      "day": "2024-08-14",
+      "map": "Sunset",
+      "a": 12,
+      "b": 635,
+      "team_a": "Sentinels",
+      "team_b": "Kiwoom DRX",
+      "score_a": 15.0,
+      "score_b": 13.0,
+      "target": 1
+    },
+    {
+      "match_id": 120887,
+      "map_index": 1,
+      "date": "2024-08-14T08:00:00+00:00",
+      "day": "2024-08-14",
+      "map": "Haven",
+      "a": 12,
+      "b": 635,
+      "team_a": "Sentinels",
+      "team_b": "Kiwoom DRX",
+      "score_a": 13.0,
+      "score_b": 8.0,
+      "target": 1
+    },
+    {
+      "match_id": 120888,
+      "map_index": 0,
+      "date": "2024-08-14T10:25:00+00:00",
+      "day": "2024-08-14",
+      "map": "Bind",
+      "a": 2782,
+      "b": 18813,
+      "team_a": "EDward Gaming",
+      "team_b": "Trace Esports",
+      "score_a": 13.0,
+      "score_b": 7.0,
+      "target": 1
+    },
+    {
+      "match_id": 120888,
+      "map_index": 1,
+      "date": "2024-08-14T10:25:00+00:00",
+      "day": "2024-08-14",
+      "map": "Sunset",
+      "a": 2782,
+      "b": 18813,
+      "team_a": "EDward Gaming",
+      "team_b": "Trace Esports",
+      "score_a": 13.0,
+      "score_b": 10.0,
+      "target": 1
+    },
+    {
+      "match_id": 120889,
+      "map_index": 0,
+      "date": "2024-08-15T08:00:00+00:00",
+      "day": "2024-08-15",
+      "map": "Icebox",
+      "a": 270,
+      "b": 2436,
+      "team_a": "G2 Esports",
+      "team_b": "Leviatán",
+      "score_a": 14.0,
+      "score_b": 16.0,
+      "target": 0
+    },
+    {
+      "match_id": 120889,
+      "map_index": 1,
+      "date": "2024-08-15T08:00:00+00:00",
+      "day": "2024-08-15",
+      "map": "Abyss",
+      "a": 270,
+      "b": 2436,
+      "team_a": "G2 Esports",
+      "team_b": "Leviatán",
+      "score_a": 5.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120890,
+      "map_index": 0,
+      "date": "2024-08-15T10:35:00+00:00",
+      "day": "2024-08-15",
+      "map": "Lotus",
+      "a": 531,
+      "b": 757,
+      "team_a": "Fnatic",
+      "team_b": "Team Heretics",
+      "score_a": 3.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120890,
+      "map_index": 1,
+      "date": "2024-08-15T10:35:00+00:00",
+      "day": "2024-08-15",
+      "map": "Abyss",
+      "a": 531,
+      "b": 757,
+      "team_a": "Fnatic",
+      "team_b": "Team Heretics",
+      "score_a": 12.0,
+      "score_b": 14.0,
+      "target": 0
+    },
+    {
+      "match_id": 120895,
+      "map_index": 0,
+      "date": "2024-08-16T08:00:00+00:00",
+      "day": "2024-08-16",
+      "map": "Lotus",
+      "a": 635,
+      "b": 18813,
+      "team_a": "Kiwoom DRX",
+      "team_b": "Trace Esports",
+      "score_a": 13.0,
+      "score_b": 3.0,
+      "target": 1
+    },
+    {
+      "match_id": 120895,
+      "map_index": 1,
+      "date": "2024-08-16T08:00:00+00:00",
+      "day": "2024-08-16",
+      "map": "Abyss",
+      "a": 635,
+      "b": 18813,
+      "team_a": "Kiwoom DRX",
+      "team_b": "Trace Esports",
+      "score_a": 13.0,
+      "score_b": 5.0,
+      "target": 1
+    },
+    {
+      "match_id": 120896,
+      "map_index": 0,
+      "date": "2024-08-16T09:50:00+00:00",
+      "day": "2024-08-16",
+      "map": "Haven",
+      "a": 270,
+      "b": 531,
+      "team_a": "G2 Esports",
+      "team_b": "Fnatic",
+      "score_a": 3.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120896,
+      "map_index": 1,
+      "date": "2024-08-16T09:50:00+00:00",
+      "day": "2024-08-16",
+      "map": "Bind",
+      "a": 270,
+      "b": 531,
+      "team_a": "G2 Esports",
+      "team_b": "Fnatic",
+      "score_a": 11.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120891,
+      "map_index": 0,
+      "date": "2024-08-17T08:00:00+00:00",
+      "day": "2024-08-17",
+      "map": "Haven",
+      "a": 12,
+      "b": 2782,
+      "team_a": "Sentinels",
+      "team_b": "EDward Gaming",
+      "score_a": 13.0,
+      "score_b": 9.0,
+      "target": 1
+    },
+    {
+      "match_id": 120891,
+      "map_index": 1,
+      "date": "2024-08-17T08:00:00+00:00",
+      "day": "2024-08-17",
+      "map": "Lotus",
+      "a": 12,
+      "b": 2782,
+      "team_a": "Sentinels",
+      "team_b": "EDward Gaming",
+      "score_a": 9.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120891,
+      "map_index": 2,
+      "date": "2024-08-17T08:00:00+00:00",
+      "day": "2024-08-17",
+      "map": "Sunset",
+      "a": 12,
+      "b": 2782,
+      "team_a": "Sentinels",
+      "team_b": "EDward Gaming",
+      "score_a": 6.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120892,
+      "map_index": 0,
+      "date": "2024-08-17T11:15:00+00:00",
+      "day": "2024-08-17",
+      "map": "Icebox",
+      "a": 757,
+      "b": 2436,
+      "team_a": "Team Heretics",
+      "team_b": "Leviatán",
+      "score_a": 13.0,
+      "score_b": 15.0,
+      "target": 0
+    },
+    {
+      "match_id": 120892,
+      "map_index": 1,
+      "date": "2024-08-17T11:15:00+00:00",
+      "day": "2024-08-17",
+      "map": "Lotus",
+      "a": 757,
+      "b": 2436,
+      "team_a": "Team Heretics",
+      "team_b": "Leviatán",
+      "score_a": 10.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120898,
+      "map_index": 0,
+      "date": "2024-08-18T08:00:00+00:00",
+      "day": "2024-08-18",
+      "map": "Sunset",
+      "a": 12,
+      "b": 531,
+      "team_a": "Sentinels",
+      "team_b": "Fnatic",
+      "score_a": 13.0,
+      "score_b": 11.0,
+      "target": 1
+    },
+    {
+      "match_id": 120898,
+      "map_index": 1,
+      "date": "2024-08-18T08:00:00+00:00",
+      "day": "2024-08-18",
+      "map": "Bind",
+      "a": 12,
+      "b": 531,
+      "team_a": "Sentinels",
+      "team_b": "Fnatic",
+      "score_a": 9.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120898,
+      "map_index": 2,
+      "date": "2024-08-18T08:00:00+00:00",
+      "day": "2024-08-18",
+      "map": "Lotus",
+      "a": 12,
+      "b": 531,
+      "team_a": "Sentinels",
+      "team_b": "Fnatic",
+      "score_a": 13.0,
+      "score_b": 6.0,
+      "target": 1
+    },
+    {
+      "match_id": 120897,
+      "map_index": 0,
+      "date": "2024-08-18T11:30:00+00:00",
+      "day": "2024-08-18",
+      "map": "Abyss",
+      "a": 635,
+      "b": 757,
+      "team_a": "Kiwoom DRX",
+      "team_b": "Team Heretics",
+      "score_a": 13.0,
+      "score_b": 5.0,
+      "target": 1
+    },
+    {
+      "match_id": 120897,
+      "map_index": 1,
+      "date": "2024-08-18T11:30:00+00:00",
+      "day": "2024-08-18",
+      "map": "Sunset",
+      "a": 635,
+      "b": 757,
+      "team_a": "Kiwoom DRX",
+      "team_b": "Team Heretics",
+      "score_a": 5.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120897,
+      "map_index": 2,
+      "date": "2024-08-18T11:30:00+00:00",
+      "day": "2024-08-18",
+      "map": "Icebox",
+      "a": 635,
+      "b": 757,
+      "team_a": "Kiwoom DRX",
+      "team_b": "Team Heretics",
+      "score_a": 10.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120893,
+      "map_index": 0,
+      "date": "2024-08-23T07:00:00+00:00",
+      "day": "2024-08-23",
+      "map": "Icebox",
+      "a": 2436,
+      "b": 2782,
+      "team_a": "Leviatán",
+      "team_b": "EDward Gaming",
+      "score_a": 16.0,
+      "score_b": 14.0,
+      "target": 1
+    },
+    {
+      "match_id": 120893,
+      "map_index": 1,
+      "date": "2024-08-23T07:00:00+00:00",
+      "day": "2024-08-23",
+      "map": "Lotus",
+      "a": 2436,
+      "b": 2782,
+      "team_a": "Leviatán",
+      "team_b": "EDward Gaming",
+      "score_a": 4.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120893,
+      "map_index": 2,
+      "date": "2024-08-23T07:00:00+00:00",
+      "day": "2024-08-23",
+      "map": "Abyss",
+      "a": 2436,
+      "b": 2782,
+      "team_a": "Leviatán",
+      "team_b": "EDward Gaming",
+      "score_a": 11.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120899,
+      "map_index": 0,
+      "date": "2024-08-23T10:45:00+00:00",
+      "day": "2024-08-23",
+      "map": "Haven",
+      "a": 12,
+      "b": 757,
+      "team_a": "Sentinels",
+      "team_b": "Team Heretics",
+      "score_a": 13.0,
+      "score_b": 8.0,
+      "target": 1
+    },
+    {
+      "match_id": 120899,
+      "map_index": 1,
+      "date": "2024-08-23T10:45:00+00:00",
+      "day": "2024-08-23",
+      "map": "Icebox",
+      "a": 12,
+      "b": 757,
+      "team_a": "Sentinels",
+      "team_b": "Team Heretics",
+      "score_a": 9.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120899,
+      "map_index": 2,
+      "date": "2024-08-23T10:45:00+00:00",
+      "day": "2024-08-23",
+      "map": "Abyss",
+      "a": 12,
+      "b": 757,
+      "team_a": "Sentinels",
+      "team_b": "Team Heretics",
+      "score_a": 7.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120900,
+      "map_index": 0,
+      "date": "2024-08-24T07:00:00+00:00",
+      "day": "2024-08-24",
+      "map": "Icebox",
+      "a": 757,
+      "b": 2436,
+      "team_a": "Team Heretics",
+      "team_b": "Leviatán",
+      "score_a": 13.0,
+      "score_b": 7.0,
+      "target": 1
+    },
+    {
+      "match_id": 120900,
+      "map_index": 1,
+      "date": "2024-08-24T07:00:00+00:00",
+      "day": "2024-08-24",
+      "map": "Sunset",
+      "a": 757,
+      "b": 2436,
+      "team_a": "Team Heretics",
+      "team_b": "Leviatán",
+      "score_a": 15.0,
+      "score_b": 13.0,
+      "target": 1
+    },
+    {
+      "match_id": 120900,
+      "map_index": 2,
+      "date": "2024-08-24T07:00:00+00:00",
+      "day": "2024-08-24",
+      "map": "Abyss",
+      "a": 757,
+      "b": 2436,
+      "team_a": "Team Heretics",
+      "team_b": "Leviatán",
+      "score_a": 9.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120900,
+      "map_index": 3,
+      "date": "2024-08-24T07:00:00+00:00",
+      "day": "2024-08-24",
+      "map": "Lotus",
+      "a": 757,
+      "b": 2436,
+      "team_a": "Team Heretics",
+      "team_b": "Leviatán",
+      "score_a": 13.0,
+      "score_b": 3.0,
+      "target": 1
+    },
+    {
+      "match_id": 120894,
+      "map_index": 0,
+      "date": "2024-08-25T07:00:00+00:00",
+      "day": "2024-08-25",
+      "map": "Haven",
+      "a": 757,
+      "b": 2782,
+      "team_a": "Team Heretics",
+      "team_b": "EDward Gaming",
+      "score_a": 13.0,
+      "score_b": 6.0,
+      "target": 1
+    },
+    {
+      "match_id": 120894,
+      "map_index": 1,
+      "date": "2024-08-25T07:00:00+00:00",
+      "day": "2024-08-25",
+      "map": "Sunset",
+      "a": 757,
+      "b": 2782,
+      "team_a": "Team Heretics",
+      "team_b": "EDward Gaming",
+      "score_a": 4.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120894,
+      "map_index": 2,
+      "date": "2024-08-25T07:00:00+00:00",
+      "day": "2024-08-25",
+      "map": "Lotus",
+      "a": 757,
+      "b": 2782,
+      "team_a": "Team Heretics",
+      "team_b": "EDward Gaming",
+      "score_a": 9.0,
+      "score_b": 13.0,
+      "target": 0
+    },
+    {
+      "match_id": 120894,
+      "map_index": 3,
+      "date": "2024-08-25T07:00:00+00:00",
+      "day": "2024-08-25",
+      "map": "Bind",
+      "a": 757,
+      "b": 2782,
+      "team_a": "Team Heretics",
+      "team_b": "EDward Gaming",
+      "score_a": 13.0,
+      "score_b": 11.0,
+      "target": 1
+    },
+    {
+      "match_id": 120894,
+      "map_index": 4,
+      "date": "2024-08-25T07:00:00+00:00",
+      "day": "2024-08-25",
+      "map": "Abyss",
+      "a": 757,
+      "b": 2782,
+      "team_a": "Team Heretics",
+      "team_b": "EDward Gaming",
+      "score_a": 9.0,
+      "score_b": 13.0,
+      "target": 0
+    }
+  ],
+  "agentCounts": [
+    {
+      "count": 107,
+      "title": "Omen",
+      "icon": "https://cdn.thespike.gg/agents%2Fomen_1591769923431.png",
+      "overallPickRate": "50.47",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "11.11",
+          "pickCount": 4,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "86.96",
+          "pickCount": 40,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "58.33",
+          "pickCount": 7,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "64.29",
+          "pickCount": 18,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "42.86",
+          "pickCount": 12,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "72.22",
+          "pickCount": 26,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 90,
+      "title": "Sova",
+      "icon": "https://cdn.thespike.gg/agents%2Fsova_1591769948706.png",
+      "overallPickRate": "42.45",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "66.67",
+          "pickCount": 8,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "57.14",
+          "pickCount": 16,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "82.14",
+          "pickCount": 23,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "84.62",
+          "pickCount": 22,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "58.33",
+          "pickCount": 21,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 86,
+      "title": "Viper",
+      "icon": "https://cdn.thespike.gg/agents%2Fviper_1591769954563.png",
+      "overallPickRate": "40.57",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "75.00",
+          "pickCount": 27,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "58.70",
+          "pickCount": 27,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "10.71",
+          "pickCount": 3,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "17.86",
+          "pickCount": 5,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "92.31",
+          "pickCount": 24,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 73,
+      "title": "Cypher",
+      "icon": "https://cdn.thespike.gg/agents%2Fcypher_1591769911674.png",
+      "overallPickRate": "34.43",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "13.89",
+          "pickCount": 5,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "15.22",
+          "pickCount": 7,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "25.00",
+          "pickCount": 3,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "50.00",
+          "pickCount": 14,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "64.29",
+          "pickCount": 18,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "72.22",
+          "pickCount": 26,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 70,
+      "title": "Raze",
+      "icon": "https://cdn.thespike.gg/agents%2Fraze_1591769934372.png",
+      "overallPickRate": "33.02",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "72.22",
+          "pickCount": 26,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "65.22",
+          "pickCount": 30,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "3.57",
+          "pickCount": 1,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "36.11",
+          "pickCount": 13,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 59,
+      "title": "Fade",
+      "icon": "https://cdn.thespike.gg/agents%2Ffade_1685969981829.png",
+      "overallPickRate": "27.83",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "52.78",
+          "pickCount": 19,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "78.26",
+          "pickCount": 36,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "3.57",
+          "pickCount": 1,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "8.33",
+          "pickCount": 3,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 56,
+      "title": "Killjoy",
+      "icon": "https://cdn.thespike.gg/agents%2Fkilljoy-thumb_1597648003087.png",
+      "overallPickRate": "26.42",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "45.65",
+          "pickCount": 21,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "33.33",
+          "pickCount": 4,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "14.29",
+          "pickCount": 4,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "10.71",
+          "pickCount": 3,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "92.31",
+          "pickCount": 24,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 50,
+      "title": "Jett",
+      "icon": "https://cdn.thespike.gg/agents%2Fjett_1591769918712.png",
+      "overallPickRate": "23.58",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "6.52",
+          "pickCount": 3,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "58.33",
+          "pickCount": 7,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "14.29",
+          "pickCount": 4,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "67.86",
+          "pickCount": 19,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "65.38",
+          "pickCount": 17,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 46,
+      "title": "Gekko",
+      "icon": "https://cdn.thespike.gg/agents%2Fgekko_1682936642680.png",
+      "overallPickRate": "21.70",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "61.11",
+          "pickCount": 22,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "4.35",
+          "pickCount": 2,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "3.57",
+          "pickCount": 1,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "25.00",
+          "pickCount": 7,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "38.46",
+          "pickCount": 10,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "11.11",
+          "pickCount": 4,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 41,
+      "title": "Breach",
+      "icon": "https://cdn.thespike.gg/agents%2Fbreach_1591769901176.png",
+      "overallPickRate": "19.34",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "28.26",
+          "pickCount": 13,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "42.86",
+          "pickCount": 12,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "44.44",
+          "pickCount": 16,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 37,
+      "title": "Neon",
+      "icon": "https://cdn.thespike.gg/agents%2Fneon_1641977227735.png",
+      "overallPickRate": "17.45",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "2.78",
+          "pickCount": 1,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "17.39",
+          "pickCount": 8,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "32.14",
+          "pickCount": 9,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "15.38",
+          "pickCount": 4,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "41.67",
+          "pickCount": 15,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 34,
+      "title": "KAY/O",
+      "icon": "https://cdn.thespike.gg/agents%2Fkayo_1625816973689.png",
+      "overallPickRate": "16.04",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "2.17",
+          "pickCount": 1,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "41.67",
+          "pickCount": 5,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "32.14",
+          "pickCount": 9,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "30.77",
+          "pickCount": 8,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "30.56",
+          "pickCount": 11,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 22,
+      "title": "Brimstone",
+      "icon": "https://cdn.thespike.gg/agents%2Fbrimstone_1591769906105.png",
+      "overallPickRate": "10.38",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "61.11",
+          "pickCount": 22,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 21,
+      "title": "Astra",
+      "icon": "https://cdn.thespike.gg/agents%2Fastra_1615807543378.png",
+      "overallPickRate": "9.91",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "11.11",
+          "pickCount": 4,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "2.17",
+          "pickCount": 1,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "50.00",
+          "pickCount": 14,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "5.56",
+          "pickCount": 2,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 13,
+      "title": "Skye",
+      "icon": "https://cdn.thespike.gg/agents%2Fskye_1603823288264.png",
+      "overallPickRate": "6.13",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "30.56",
+          "pickCount": 11,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "2.17",
+          "pickCount": 1,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "3.57",
+          "pickCount": 1,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 13,
+      "title": "Yoru",
+      "icon": "https://cdn.thespike.gg/agents%2Fyoru_1610920745143.png",
+      "overallPickRate": "6.13",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "11.11",
+          "pickCount": 4,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "14.29",
+          "pickCount": 4,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "17.86",
+          "pickCount": 5,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 12,
+      "title": "Harbor",
+      "icon": "https://cdn.thespike.gg/agents%2Fharbor_1685969986440.png",
+      "overallPickRate": "5.66",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "14.29",
+          "pickCount": 4,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "30.77",
+          "pickCount": 8,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 8,
+      "title": "Deadlock",
+      "icon": "https://cdn.thespike.gg/agents%2Fdeadlock_1687878399837.png",
+      "overallPickRate": "3.77",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "8.33",
+          "pickCount": 3,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "2.17",
+          "pickCount": 1,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "25.00",
+          "pickCount": 3,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "2.78",
+          "pickCount": 1,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 7,
+      "title": "Sage",
+      "icon": "https://cdn.thespike.gg/agents%2Fsage_1591769944208.png",
+      "overallPickRate": "3.30",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "8.33",
+          "pickCount": 1,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "3.57",
+          "pickCount": 1,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "11.54",
+          "pickCount": 3,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "5.56",
+          "pickCount": 2,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 7,
+      "title": "Clove",
+      "icon": "https://cdn.thespike.gg/agents%2Fclove_1711546619270.png",
+      "overallPickRate": "3.30",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "13.04",
+          "pickCount": 6,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "8.33",
+          "pickCount": 1,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 5,
+      "title": "Chamber",
+      "icon": "https://cdn.thespike.gg/agents%2Fchamber_1638003591042.png",
+      "overallPickRate": "2.36",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "5.56",
+          "pickCount": 2,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "6.52",
+          "pickCount": 3,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Iso",
+      "icon": "https://cdn.thespike.gg/agents%2Fiso_1701099228919.png",
+      "overallPickRate": "0.94",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "7.14",
+          "pickCount": 2,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    },
+    {
+      "count": 1,
+      "title": "Phoenix",
+      "icon": "https://cdn.thespike.gg/agents%2Fphoenix_1591769928069.png",
+      "overallPickRate": "0.47",
+      "maps": [
+        {
+          "mapId": 2,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        },
+        {
+          "mapId": 9,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 46
+        },
+        {
+          "mapId": 4,
+          "pickRate": "8.33",
+          "pickCount": 1,
+          "totalPickCount": 12
+        },
+        {
+          "mapId": 3,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 11,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 28
+        },
+        {
+          "mapId": 5,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 26
+        },
+        {
+          "mapId": 10,
+          "pickRate": "0",
+          "pickCount": 0,
+          "totalPickCount": 36
+        }
+      ]
+    }
+  ],
+  "mapCounts": [
+    {
+      "amount": 18,
+      "title": "Bind",
+      "id": 2
+    },
+    {
+      "amount": 23,
+      "title": "Lotus",
+      "id": 9
+    },
+    {
+      "amount": 6,
+      "title": "Ascent",
+      "id": 4
+    },
+    {
+      "amount": 14,
+      "title": "Haven",
+      "id": 3
+    },
+    {
+      "amount": 14,
+      "title": "Abyss",
+      "id": 11
+    },
+    {
+      "amount": 13,
+      "title": "Icebox",
+      "id": 5
+    },
+    {
+      "amount": 18,
+      "title": "Sunset",
+      "id": 10
+    }
+  ],
+  "topPlayers": [
+    {
+      "id": 5652,
+      "nickname": "Derke",
+      "slug": "derke",
+      "playerRating": "1.24",
+      "totalMapCount": 14,
+      "country": "Finland",
+      "countryCode": "fi"
+    },
+    {
+      "id": 12559,
+      "nickname": "zekken",
+      "slug": "zekken",
+      "playerRating": "1.23",
+      "totalMapCount": 17,
+      "country": "United States",
+      "countryCode": "us"
+    },
+    {
+      "id": 42531,
+      "nickname": "Primmie",
+      "slug": "primmie",
+      "playerRating": "1.23",
+      "totalMapCount": 4,
+      "country": "Thailand",
+      "countryCode": "th"
+    },
+    {
+      "id": 2908,
+      "nickname": "keznit",
+      "slug": "keznit",
+      "playerRating": "1.23",
+      "totalMapCount": 8,
+      "country": "Chile",
+      "countryCode": "cl"
+    },
+    {
+      "id": 13241,
+      "nickname": "ZmjjKK",
+      "slug": "zmjjkk",
+      "playerRating": "1.20",
+      "totalMapCount": 21,
+      "country": "China",
+      "countryCode": "cn"
+    },
+    {
+      "id": 23528,
+      "nickname": "Meteor",
+      "slug": "meteor",
+      "playerRating": "1.18",
+      "totalMapCount": 7,
+      "country": "South Korea",
+      "countryCode": "kr"
+    },
+    {
+      "id": 2645,
+      "nickname": "trexx",
+      "slug": "trexx",
+      "playerRating": "1.18",
+      "totalMapCount": 7,
+      "country": "Russian Federation",
+      "countryCode": "ru"
+    },
+    {
+      "id": 265,
+      "nickname": "TenZ",
+      "slug": "tenz",
+      "playerRating": "1.16",
+      "totalMapCount": 17,
+      "country": "Canada",
+      "countryCode": "ca"
+    }
+  ],
+  "audit": {
+    "maps_in_results": 86,
+    "maps_in_overview": 106,
+    "mismatch": true
+  }
+}
