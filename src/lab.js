@@ -5,11 +5,11 @@ let report,snapshot;
 const labels={experience_diff:'Experiência em mapas',round_share_diff:'Rounds vencidos no histórico',win_rate_diff:'Vitórias no histórico',map_experience_diff:'Experiência no mapa',map_win_rate_diff:'Vitórias no mapa',recent_form_diff:'Forma nos últimos cinco mapas'};
 function bars(id,entries){const root=$(id);root.replaceChildren();const max=Math.max(1,...entries.map(e=>e[1]));for(const [label,value]of entries){const row=document.createElement('div');row.className='chart-row';const name=document.createElement('span');name.textContent=label;const track=document.createElement('div');track.className='chart-track';const fill=document.createElement('div');fill.className='chart-fill';fill.style.width=Math.max(0,value/max*100)+'%';track.append(fill);const amount=document.createElement('span');amount.textContent=Number.isInteger(value)?value:value.toFixed(3);row.append(name,track,amount);root.append(row);}if(!entries.length)root.textContent='Sem registros neste recorte.';}
 function render(){
- const event=$('analysis-event').value,map=$('analysis-map').value,region=$('analysis-region').value;
- const query=new URLSearchParams({event,map,region});history.replaceState(null,'','/lab.html?'+query);
+ const event=$('analysis-event').value,map=$('analysis-map').value;
+ const query=new URLSearchParams({event,map});history.replaceState(null,'','/lab.html?'+query);
  $('analysis-content').hidden=true;
  if(!report||!snapshot)return;
- if(event!==String(report.event_id)||region){
+ if(event!==String(report.event_id)){
   $('analysis-status').textContent='Ainda não há base histórica e modelo validados para este recorte. Consulte os rankings no dashboard. Nenhum resultado de outro torneio foi aplicado.';
   return;
  }
@@ -23,7 +23,7 @@ function render(){
  bars('map-chart',[...maps].sort((a,b)=>b[1]-a[1]));bars('timeline',[...days].sort((a,b)=>a[0].localeCompare(b[0])));
  bars('agent-chart',snapshot.agentCounts.map(a=>[a.title,map?Number(a.maps.find(m=>String(m.mapId)===map)?.pickCount??0):Number(a.count)]).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,15));
 }
-for(const [id,key]of [['analysis-event','event'],['analysis-map','map'],['analysis-region','region']]){
+for(const [id,key]of [['analysis-event','event'],['analysis-map','map']]){
  const value=params.has(key)?params.get(key):(key==='event'?'3218':'');
  if(![...$(id).options].some(o=>o.value===value))$(id).add(new Option((key==='event'?'Evento ':'ID ')+value,value));
  $(id).value=value;$(id).addEventListener('change',render);

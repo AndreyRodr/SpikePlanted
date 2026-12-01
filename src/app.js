@@ -7,7 +7,7 @@ const format=v=>numeric(v)===null?'—':numeric(v).toLocaleString('pt-BR',{maxim
 
 function updateAnalysisLink(){
  const event=$('event').value==='custom'?$('custom-event').value:$('event').value;
- $('match-analysis').href='/lab.html?'+new URLSearchParams({event,map:$('map').value,region:$('region').value});
+ $('match-analysis').href='/lab.html?'+new URLSearchParams({event,map:$('map').value});
 }
 function renderSimilarity(){
  $('similarity-panel').hidden=section!=='players';
@@ -29,10 +29,10 @@ function render(){const c=config[section],metric=$('metric').value;const ranked=
  renderSimilarity();
 }
 document.querySelectorAll('[data-section]').forEach(button=>button.addEventListener('click',()=>{if(busy)return;section=button.dataset.section;document.querySelectorAll('[data-section]').forEach(b=>b.classList.toggle('active',b===button));configure();$('status').textContent='Seção alterada. Consulte o novo recorte.';}));
-for(const id of ['event','region','map','custom-event'])$(id).addEventListener('change',()=>{$('custom-wrap').hidden=$('event').value!=='custom';reset();$('status').textContent='Filtros alterados. Consulte novamente.';});
+for(const id of ['event','map','custom-event'])$(id).addEventListener('change',()=>{$('custom-wrap').hidden=$('event').value!=='custom';reset();$('status').textContent='Filtros alterados. Consulte novamente.';});
 for(const id of ['similar-player','similar-k'])$(id).addEventListener('change',renderSimilarity);
 for(const id of ['metric','minimum','top'])$(id).addEventListener('input',render);
-$('filters').addEventListener('submit',async event=>{event.preventDefault();if(busy)return;const eventId=$('event').value==='custom'?$('custom-event').value:$('event').value;if($('event').value==='custom'&&!/^\d+$/.test(eventId)){$('status').textContent='Informe um ID de evento válido.';return;}reset();busy=true;document.querySelectorAll('#filters input,#filters select,#filters button,nav button').forEach(e=>e.disabled=true);$('status').textContent='Consultando TheSpike…';const params=new URLSearchParams({section});for(const [key,value] of Object.entries({event:eventId,region:$('region').value,map:$('map').value}))if(value)params.set(key,value);
+$('filters').addEventListener('submit',async event=>{event.preventDefault();if(busy)return;const eventId=$('event').value==='custom'?$('custom-event').value:$('event').value;if($('event').value==='custom'&&!/^\d+$/.test(eventId)){$('status').textContent='Informe um ID de evento válido.';return;}reset();busy=true;document.querySelectorAll('#filters input,#filters select,#filters button,nav button').forEach(e=>e.disabled=true);$('status').textContent='Consultando TheSpike…';const params=new URLSearchParams({section});for(const [key,value] of Object.entries({event:eventId,map:$('map').value}))if(value)params.set(key,value);
  try{const response=await fetch(`/api/stats?${params}`);const data=await response.json();if(!response.ok)throw new Error(data.error||'Falha na consulta.');rows=data.rows;$('updated').textContent=new Date(data.collectedAt).toLocaleString('pt-BR');$('provenance').textContent=`Fonte: ${data.source} | Coleta: ${data.collectedAt}`;$('status').textContent=Number(data.pageCount)>1?`Atenção: apenas a página retornada está disponível (${data.pageCount} páginas indicadas). Ranking parcial.`:`Consulta concluída · ${rows.length} registros retornados. Cobertura limitada à resposta da fonte.`;render();}catch(error){$('status').textContent=error.message;$('empty').textContent='Dados indisponíveis. Tente consultar novamente mais tarde.';}finally{busy=false;document.querySelectorAll('#filters input,#filters select,#filters button,nav button').forEach(e=>e.disabled=false);}});
 $('export').addEventListener('click',()=>{const c=config[section],metric=$('metric').value;const escape=value=>'"'+String(value??'').replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';const csv=[[c.name,metric,c.sample],...visible.map(r=>[r[c.name],r[metric],r[c.sample]])].map(row=>row.map(escape).join(';')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=`spikeplanted-${section}.csv`;a.click();URL.revokeObjectURL(url);});
 configure();
