@@ -9,3 +9,5 @@ nav a{padding:15px;color:#ff9aaa;text-decoration:none;font-size:14px}a{color:#ff
 #event-options [role=option]{padding:12px 14px;cursor:pointer;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
 #event-options [role=option]:hover,#event-options [aria-selected=true]{background:#35313e;color:#ff9cab}
 .tournament-picker .hint{font-size:13px;min-height:20px}
+
+.composition-card{margin-top:16px;padding:18px;border:1px solid var(--border);border-radius:6px;background:#19232d}.composition-card h3{font-size:16px;line-height:1.6;margin:0}.composition-card p{color:#b6c6d6;margin-bottom:0}#composition-min{max-width:180px}
