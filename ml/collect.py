@@ -43,7 +43,7 @@ def collect(event):
         if match_id in seen or match.get("isFinished") != 1 or match.get("forfeitTeamId") is not None:
             continue
         seen.add(match_id)
-        data = get(f"/match/{match_id}/stats", f"match-{match_id}.json")
+        data = get(f"/match/{match_id}/stats?language=en", f"match-{match_id}.json")
         if not isinstance(data.get("maps"), list):
             raise ValueError(f"Formato inválido: partida {match_id}")
         print(f"{len(seen)} partidas coletadas; última {match_id}", flush=True)

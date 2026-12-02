@@ -11,3 +11,5 @@ nav a{padding:15px;color:#ff9aaa;text-decoration:none;font-size:14px}a{color:#ff
 .tournament-picker .hint{font-size:13px;min-height:20px}
 
 .composition-card{margin-top:16px;padding:18px;border:1px solid var(--border);border-radius:6px;background:#19232d}.composition-card h3{font-size:16px;line-height:1.6;margin:0}.composition-card p{color:#b6c6d6;margin-bottom:0}#composition-min{max-width:180px}
+
+#agent-model-status{border-left:3px solid var(--red);padding:10px 16px;background:#19232d;font-size:14px}#agent-performance-panel td:first-child{color:#edf2f7;width:auto}#agent-performance-panel .controls{align-items:end;max-width:760px}#agent-export{min-height:43px}

@@ -38,3 +38,7 @@ O acervo histórico permite filtrar mapas por data e mapa; agentes são agregado
 Para reproduzir: instale `ml/requirements.txt`, execute `python ml/train.py --source data/source.json` e `python -m unittest discover -s ml -p 'test_*.py'`. Depois `npm test` e `npm run build`. O treino não é executado na Vercel. Consulte `docs/METODOLOGIA.md` para detalhes e relação com as aulas.
 
 Antes de ampliar coleta pública: verificar termos de uso, limites e disponibilidade da fonte; não contornar bloqueios 401/403/429. Cache CDN não é um limitador global de requisições.
+
+## Desempenho individual por agente
+
+A seção **Desempenho esperado por agente** compara o histórico jogador × agente × mapa do torneio selecionado. A coleta individual usa `/api/player-agents`, com cobertura explícita e exportação JSON. O pipeline `ml/agent_regression.py` compara Árvore, Random Forest e KNN de regressão temporal contra a média histórica. Previsões ficam indisponíveis sem amostra suficiente ou ganho no teste. O artefato inicial está vazio: a coleta real ainda precisa ser validada, pois a fonte retornou 403 no ambiente de implementação. Veja [metodologia e reprodução](docs/DESEMPENHO_POR_AGENTE.md).
