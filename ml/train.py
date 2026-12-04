@@ -13,7 +13,6 @@ import json
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
 import sklearn
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import RandomForestClassifier
@@ -74,7 +73,7 @@ def valid_maps(source):
     return sorted(output, key=lambda r: (r["date"], r["match_id"], r["map_index"])), dict(rejected)
 
 
-def build_features(games):
+def build_feature_rows(games):
     """KDD/transformação: engenharia temporal de atributos sem olhar o futuro.
 
     Features são diferenças A-B; taxas (vitórias+1)/(jogos+2) usam suavização
@@ -105,31 +104,42 @@ def build_features(games):
                 item = (won, score, game["score_a"] + game["score_b"])
                 history[team].append(item)
                 map_history[(team, game["map"])].append(item)
-    return pd.DataFrame(rows)
+    return rows
+
+
+def build_features(games):
+    # DataFrame apenas nas ferramentas locais de exportação; não no servidor.
+    import pandas as pd
+    return pd.DataFrame(build_feature_rows(games))
+
+
+def split_rows(rows):
+    days=sorted({r['day'] for r in rows})
+    if len(days)<10 or len(rows)<50:
+        raise ValueError("Base insuficiente para este protocolo: requer 10 dias e 50 mapas")
+    cutoff=max(6,int(len(days)*.75))
+    train=[r for r in rows if r['day'] in days[:cutoff]]
+    test=[r for r in rows if r['day'] in days[cutoff:]]
+    folds=[]
+    train_days=np.array(days[:cutoff])
+    for a,b in TimeSeriesSplit(n_splits=5).split(train_days):
+        ti=np.array([i for i,r in enumerate(train) if r['day'] in train_days[a]])
+        vi=np.array([i for i,r in enumerate(train) if r['day'] in train_days[b]])
+        assert max(train[i]['day'] for i in ti)<min(train[i]['day'] for i in vi)
+        folds.append((ti,vi))
+    assert {r['match_id'] for r in train}.isdisjoint(r['match_id'] for r in test)
+    assert max(r['day'] for r in train)<min(r['day'] for r in test)
+    return train,test,folds
 
 
 def temporal_split(frame):
-    """~75% dos DIAS para desenvolvimento; últimos ~25% para teste final.
+    import pandas as pd
+    train,test,folds=split_rows(frame.to_dict('records'))
+    return pd.DataFrame(train),pd.DataFrame(test),folds
 
-    Difere de split aleatório da aula por causa da dependência temporal.
-    Os cinco folds internos também avançam no tempo, por dias inteiros.
-    """
-    days = sorted(frame.day.unique())
-    if len(days) < 10 or len(frame) < 50:
-        raise ValueError("Base insuficiente para este protocolo: requer 10 dias e 50 mapas")
-    cutoff = max(6, int(len(days)*.75))
-    train = frame[frame.day.isin(days[:cutoff])].reset_index(drop=True)
-    test = frame[frame.day.isin(days[cutoff:])].reset_index(drop=True)
-    folds = []
-    train_days = np.array(days[:cutoff])
-    for a, b in TimeSeriesSplit(n_splits=5).split(train_days):
-        ti = np.flatnonzero(train.day.isin(train_days[a]))
-        vi = np.flatnonzero(train.day.isin(train_days[b]))
-        assert train.iloc[ti].day.max() < train.iloc[vi].day.min()
-        folds.append((ti, vi))
-    assert set(train.match_id).isdisjoint(test.match_id)
-    assert train.day.max() < test.day.min()
-    return train, test, folds
+
+def matrix(rows):
+    return np.asarray([[r[f] for f in FEATURES] for r in rows],dtype=float)
 
 
 def metrics(y, predicted):
@@ -138,10 +148,10 @@ def metrics(y, predicted):
 
 def analyze(source, source_hash):
     games, rejected = valid_maps(source)
-    frame = build_features(games)
-    train, test, folds = temporal_split(frame)
-    X, y = train[FEATURES], train.target
-    Xt, yt = test[FEATURES], test.target
+    frame = build_feature_rows(games)
+    train, test, folds = split_rows(frame)
+    X, y = matrix(train), np.asarray([r["target"] for r in train])
+    Xt, yt = matrix(test), np.asarray([r["target"] for r in test])
     # TÉCNICA 1 — CART: divisões que reduzem impureza de Gini.
     # Profundidade e mínimo por folha controlam complexidade/overfitting.
     # TÉCNICA 2 — Random Forest: bootstrap + atributos aleatórios por divisão;
@@ -164,7 +174,7 @@ def analyze(source, source_hash):
     for name, search in searches.items():
         estimator = search.best_estimator_
         report = {"name": name, "selected": name == chosen, "params": search.best_params_, "cv_f1_macro": search.best_score_, "cv_std": float(search.cv_results_["std_test_score"][search.best_index_]), "train": metrics(y, estimator.predict(X)), "test": metrics(yt, estimator.predict(Xt))}
-        report["predictions"] = [{"match_id": int(row.match_id), "map": row["map"], "date": row.day, "team_a": row.team_a, "team_b": row.team_b, "actual": int(row.target), "predicted": int(pred)} for (_, row), pred in zip(test.iterrows(), estimator.predict(Xt))]
+        report["predictions"] = [{"match_id": int(row["match_id"]), "map": row["map"], "date": row["day"], "team_a": row["team_a"], "team_b": row["team_b"], "actual": int(row["target"]), "predicted": int(pred)} for row, pred in zip(test, estimator.predict(Xt))]
         report["cv_candidates"] = [{"params": params, "mean_f1": float(mean), "std_f1": float(std)} for params, mean, std in zip(search.cv_results_["params"], search.cv_results_["mean_test_score"], search.cv_results_["std_test_score"])]
         if hasattr(estimator, "feature_importances_"):
             report["importances"] = dict(zip(FEATURES, estimator.feature_importances_.tolist()))
@@ -174,16 +184,17 @@ def analyze(source, source_hash):
     baseline = DummyClassifier(strategy="most_frequent").fit(X,y)
     reports.append({"name":"Baseline (classe majoritária)", "selected":False, "params":{"strategy":"most_frequent"}, "train":metrics(y,baseline.predict(X)), "test":metrics(yt,baseline.predict(Xt))})
     overview = source["overview"]["dados"]
-    summary = {"event_id":source["results"]["dados"]["id"], "event":source["results"]["dados"]["title"], "generated_at":datetime.now(timezone.utc).isoformat(), "source_sha256":source_hash, "sklearn_version":sklearn.__version__, "features":FEATURES, "labels":LABELS, "selected_model":chosen, "rows":len(frame), "matches":int(frame.match_id.nunique()), "train_rows":len(train), "test_rows":len(test), "train_matches":int(train.match_id.nunique()), "test_matches":int(test.match_id.nunique()), "train_period":[train.day.min(),train.day.max()], "test_period":[test.day.min(),test.day.max()], "train_classes":{str(k):int(v) for k,v in y.value_counts().items()}, "test_classes":{str(k):int(v) for k,v in yt.value_counts().items()}, "folds":[{"train_rows":len(a),"validation_rows":len(b),"train_end":train.iloc[a].day.max(),"validation_start":train.iloc[b].day.min()} for a,b in folds], "rejected":rejected, "audit":{"maps_in_results":len(games),"maps_in_overview":overview.get("totalMapCount"),"mismatch":len(games)!=overview.get("totalMapCount")}, "models":reports}
-    snapshot={"event_id":summary["event_id"],"event":summary["event"],"source_url":source["results"]["url"],"source_sha256":summary["source_sha256"],"period":[frame.day.min(),frame.day.max()],"maps":games,"agentCounts":overview["agentCounts"],"mapCounts":overview["mapCounts"],"topPlayers":overview.get("topPlayers",[]),"audit":summary["audit"]}
+    summary = {"event_id":source["results"]["dados"]["id"], "event":source["results"]["dados"]["title"], "generated_at":datetime.now(timezone.utc).isoformat(), "source_sha256":source_hash, "sklearn_version":sklearn.__version__, "features":FEATURES, "labels":LABELS, "selected_model":chosen, "rows":len(frame), "matches":len({r["match_id"] for r in frame}), "train_rows":len(train), "test_rows":len(test), "train_matches":len({r["match_id"] for r in train}), "test_matches":len({r["match_id"] for r in test}), "train_period":[min(r["day"] for r in train),max(r["day"] for r in train)], "test_period":[min(r["day"] for r in test),max(r["day"] for r in test)], "train_classes":{str(k):int(v) for k,v in Counter(y).items()}, "test_classes":{str(k):int(v) for k,v in Counter(yt).items()}, "folds":[{"train_rows":len(a),"validation_rows":len(b),"train_end":max(train[i]["day"] for i in a),"validation_start":min(train[i]["day"] for i in b)} for a,b in folds], "rejected":rejected, "audit":{"maps_in_results":len(games),"maps_in_overview":overview.get("totalMapCount"),"mismatch":len(games)!=overview.get("totalMapCount")}, "models":reports}
+    snapshot={"event_id":summary["event_id"],"event":summary["event"],"source_url":source["results"]["url"],"source_sha256":summary["source_sha256"],"period":[min(r["day"] for r in frame),max(r["day"] for r in frame)],"maps":games,"agentCounts":overview["agentCounts"],"mapCounts":overview["mapCounts"],"topPlayers":overview.get("topPlayers",[]),"audit":summary["audit"]}
     return summary, snapshot, searches[chosen].best_estimator_, train, test
 
 def run(source_path):
+    import pandas as pd
     raw=source_path.read_bytes()
     summary,snapshot,_,frame_train,frame_test=analyze(json.loads(raw),hashlib.sha256(raw).hexdigest())
     out=ROOT/"data"/"processed"
     out.mkdir(parents=True,exist_ok=True)
-    pd.concat([frame_train,frame_test]).to_csv(out/"features.csv",index=False)
+    pd.DataFrame(frame_train+frame_test).to_csv(out/"features.csv",index=False)
     (out/"experiment.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2,allow_nan=False))
     (out/"snapshot.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2,allow_nan=False))
     print(json.dumps({"rows":summary["rows"],"selected":summary["selected_model"]},ensure_ascii=False))

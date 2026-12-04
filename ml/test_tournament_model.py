@@ -42,3 +42,29 @@ class TournamentTests(unittest.TestCase):
         with patch.object(api,'check_history'),patch.object(api,'get_json',return_value={}),patch.object(api,'prepare',side_effect=InsufficientHistory('Não há histórico suficiente')) as train,patch.object(api.time,'sleep'):
             code,data,_=api.process(2);self.assertEqual(code,422);self.assertEqual(data['code'],'INSUFFICIENT_HISTORY');self.assertNotIn('model',data)
             api.process(2);self.assertEqual(train.call_count,1)
+
+class RuntimeSizeRegressionTests(unittest.TestCase):
+    def test_runtime_works_without_pandas_and_preserves_published_metrics(self):
+        # Bloqueia pandas no subprocesso: detecta importações acidentais no caminho web.
+        code='''
+import importlib.abc,sys,json
+class NoPandas(importlib.abc.MetaPathFinder):
+ def find_spec(self,fullname,path=None,target=None):
+  if fullname=='pandas' or fullname.startswith('pandas.'):
+   raise ImportError('pandas não faz parte da função web')
+sys.meta_path.insert(0,NoPandas())
+from ml.tournament_model import prepare
+source=json.load(open('data/source.json'))
+report=prepare(source['results']['dados'],source['overview']['dados'],3218)['report']
+reference=json.load(open('data/processed/experiment.json'))
+assert report['selected_model']==reference['selected_model']
+assert report['train_rows']==reference['train_rows'] and report['test_rows']==reference['test_rows']
+for actual,expected in zip(report['models'],reference['models']):
+ assert actual['name']==expected['name']
+ assert actual['params']==expected['params']
+ assert actual['test']==expected['test']
+ if 'cv_f1_macro' in actual:assert abs(actual['cv_f1_macro']-expected['cv_f1_macro'])<1e-12
+assert 'pandas' not in sys.modules
+'''
+        import sys
+        subprocess.run([sys.executable,'-c',code],cwd=ROOT,check=True,capture_output=True)
