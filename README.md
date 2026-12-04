@@ -38,3 +38,11 @@ O acervo histórico permite filtrar mapas por data e mapa; agentes são agregado
 Para reproduzir: instale `ml/requirements.txt`, execute `python ml/train.py --source data/source.json` e `python -m unittest discover -s ml -p 'test_*.py'`. Depois `npm test` e `npm run build`. O treino não é executado na Vercel. Consulte `docs/METODOLOGIA.md` para detalhes e relação com as aulas.
 
 Antes de ampliar coleta pública: verificar termos de uso, limites e disponibilidade da fonte; não contornar bloqueios 401/403/429. Cache CDN não é um limitador global de requisições.
+
+## Simular um confronto
+
+Em **Análise de partidas**, o formulário **Simular um confronto** executa o KNN exportado para duas equipes e um mapa do Champions 2024. A data da simulação precisa ser posterior ao treino e não pode exceder o dia seguinte ao acervo. Somente resultados de dias anteriores entram nos atributos; as duas equipes precisam ter histórico no mapa.
+
+O resultado exibe a equipe estimada, os seis fatores históricos e os confrontos de treino mais próximos que sustentam a decisão. Não são probabilidades calibradas nem previsões da forma atual. O modelo continua com 50% de acertos nos 26 mapas de teste; os filtros do acervo não recalculam esse desempenho.
+
+Para reproduzir o artefato: `python ml/export_match_model.py`, depois `npm test` e `npm run build`. O exportador usa os parâmetros já selecionados em `experiment.json`, ajusta o scaler e o KNN somente nos 60 mapas de treino e confere todas as previsões de teste antes de salvar `match-model.json`. O teste JavaScript compara as seis features e as 26 classificações com o Python. Se a fonte ou o modelo selecionado mudar, a exportação recusa dados incompatíveis.
