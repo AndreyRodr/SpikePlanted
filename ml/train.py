@@ -136,8 +136,7 @@ def metrics(y, predicted):
     return {"accuracy": accuracy_score(y, predicted), "f1_macro": f1_score(y, predicted, labels=[0,1], average="macro", zero_division=0), "confusion": confusion_matrix(y, predicted, labels=[0,1]).tolist(), "classes": classification_report(y, predicted, labels=[0,1], target_names=LABELS, output_dict=True, zero_division=0)}
 
 
-def run(source_path):
-    source = json.loads(source_path.read_text())
+def analyze(source, source_hash):
     games, rejected = valid_maps(source)
     frame = build_features(games)
     train, test, folds = temporal_split(frame)
@@ -175,15 +174,19 @@ def run(source_path):
     baseline = DummyClassifier(strategy="most_frequent").fit(X,y)
     reports.append({"name":"Baseline (classe majoritária)", "selected":False, "params":{"strategy":"most_frequent"}, "train":metrics(y,baseline.predict(X)), "test":metrics(yt,baseline.predict(Xt))})
     overview = source["overview"]["dados"]
-    summary = {"event_id":source["results"]["dados"]["id"], "event":source["results"]["dados"]["title"], "generated_at":datetime.now(timezone.utc).isoformat(), "source_sha256":hashlib.sha256(source_path.read_bytes()).hexdigest(), "sklearn_version":sklearn.__version__, "features":FEATURES, "labels":LABELS, "selected_model":chosen, "rows":len(frame), "matches":int(frame.match_id.nunique()), "train_rows":len(train), "test_rows":len(test), "train_matches":int(train.match_id.nunique()), "test_matches":int(test.match_id.nunique()), "train_period":[train.day.min(),train.day.max()], "test_period":[test.day.min(),test.day.max()], "train_classes":{str(k):int(v) for k,v in y.value_counts().items()}, "test_classes":{str(k):int(v) for k,v in yt.value_counts().items()}, "folds":[{"train_rows":len(a),"validation_rows":len(b),"train_end":train.iloc[a].day.max(),"validation_start":train.iloc[b].day.min()} for a,b in folds], "rejected":rejected, "audit":{"maps_in_results":len(games),"maps_in_overview":overview.get("totalMapCount"),"mismatch":len(games)!=overview.get("totalMapCount")}, "models":reports}
+    summary = {"event_id":source["results"]["dados"]["id"], "event":source["results"]["dados"]["title"], "generated_at":datetime.now(timezone.utc).isoformat(), "source_sha256":source_hash, "sklearn_version":sklearn.__version__, "features":FEATURES, "labels":LABELS, "selected_model":chosen, "rows":len(frame), "matches":int(frame.match_id.nunique()), "train_rows":len(train), "test_rows":len(test), "train_matches":int(train.match_id.nunique()), "test_matches":int(test.match_id.nunique()), "train_period":[train.day.min(),train.day.max()], "test_period":[test.day.min(),test.day.max()], "train_classes":{str(k):int(v) for k,v in y.value_counts().items()}, "test_classes":{str(k):int(v) for k,v in yt.value_counts().items()}, "folds":[{"train_rows":len(a),"validation_rows":len(b),"train_end":train.iloc[a].day.max(),"validation_start":train.iloc[b].day.min()} for a,b in folds], "rejected":rejected, "audit":{"maps_in_results":len(games),"maps_in_overview":overview.get("totalMapCount"),"mismatch":len(games)!=overview.get("totalMapCount")}, "models":reports}
+    snapshot={"event_id":summary["event_id"],"event":summary["event"],"source_url":source["results"]["url"],"source_sha256":summary["source_sha256"],"period":[frame.day.min(),frame.day.max()],"maps":games,"agentCounts":overview["agentCounts"],"mapCounts":overview["mapCounts"],"topPlayers":overview.get("topPlayers",[]),"audit":summary["audit"]}
+    return summary, snapshot, searches[chosen].best_estimator_, train, test
+
+def run(source_path):
+    raw=source_path.read_bytes()
+    summary,snapshot,_,frame_train,frame_test=analyze(json.loads(raw),hashlib.sha256(raw).hexdigest())
     out=ROOT/"data"/"processed"
     out.mkdir(parents=True,exist_ok=True)
-    frame.to_csv(out/"features.csv",index=False)
+    pd.concat([frame_train,frame_test]).to_csv(out/"features.csv",index=False)
     (out/"experiment.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2,allow_nan=False))
-    # Snapshot compacto e explícito para apresentação sem API; jamais fingir live.
-    snapshot={"event_id":summary["event_id"],"event":summary["event"],"source_url":source["results"]["url"],"source_sha256":summary["source_sha256"],"period":[frame.day.min(),frame.day.max()],"maps":games,"agentCounts":overview["agentCounts"],"mapCounts":overview["mapCounts"],"topPlayers":overview.get("topPlayers",[]),"audit":summary["audit"]}
     (out/"snapshot.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2,allow_nan=False))
-    print(json.dumps({"rows":len(frame),"train":len(train),"test":len(test),"selected":chosen,"scores":[{"name":r["name"],"test":r["test"]["accuracy"],"f1":r["test"]["f1_macro"]} for r in reports]},indent=2,ensure_ascii=False))
+    print(json.dumps({"rows":summary["rows"],"selected":summary["selected_model"]},ensure_ascii=False))
 
 
 if __name__ == "__main__":

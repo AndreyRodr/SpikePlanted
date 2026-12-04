@@ -41,8 +41,18 @@ Antes de ampliar coleta pública: verificar termos de uso, limites e disponibili
 
 ## Simular um confronto
 
-Em **Análise de partidas**, o formulário **Simular um confronto** executa o KNN exportado para duas equipes e um mapa do Champions 2024. A data da simulação precisa ser posterior ao treino e não pode exceder o dia seguinte ao acervo. Somente resultados de dias anteriores entram nos atributos; as duas equipes precisam ter histórico no mapa.
+Em **Análise de partidas**, o formulário **Simular um confronto** executa o modelo selecionado para duas equipes e um mapa do torneio consultado. A data da simulação precisa ser posterior ao treino e não pode exceder o dia seguinte ao acervo. Somente resultados de dias anteriores entram nos atributos; as duas equipes precisam ter histórico no mapa.
 
-O resultado exibe a equipe estimada, os seis fatores históricos e os confrontos de treino mais próximos que sustentam a decisão. Não são probabilidades calibradas nem previsões da forma atual. O modelo continua com 50% de acertos nos 26 mapas de teste; os filtros do acervo não recalculam esse desempenho.
+O resultado exibe a equipe estimada, os seis fatores históricos e os confrontos de treino mais próximos que sustentam a decisão. Não são probabilidades calibradas nem previsões da forma atual. O desempenho exibido vem do teste temporal daquele torneio; os filtros do acervo não recalculam esse desempenho.
 
-Para reproduzir o artefato: `python ml/export_match_model.py`, depois `npm test` e `npm run build`. O exportador usa os parâmetros já selecionados em `experiment.json`, ajusta o scaler e o KNN somente nos 60 mapas de treino e confere todas as previsões de teste antes de salvar `match-model.json`. O teste JavaScript compara as seis features e as 26 classificações com o Python. Se a fonte ou o modelo selecionado mudar, a exportação recusa dados incompatíveis.
+Para reproduzir o artefato histórico fixo do Champions 2024: `python ml/export_match_model.py`, depois `npm test` e `npm run build`. O exportador usa os parâmetros já selecionados em `experiment.json`, ajusta o scaler e o KNN somente nos 60 mapas de treino e confere todas as previsões de teste antes de salvar `match-model.json`. O teste JavaScript compara as seis features e as 26 classificações com o Python. Se a fonte ou o modelo selecionado mudar, a exportação recusa dados incompatíveis.
+
+## Treinar o torneio selecionado
+
+A análise interativa agora chama `/api/tournament-model?event=ID`. A função Python coleta os resultados e o resumo do evento, prepara os mesmos atributos temporais e compara Árvore, Random Forest e KNN por validação temporal. O modelo selecionado é serializado para executar as simulações no navegador. Árvores mostram as regras percorridas; Random Forest mostra as importâncias globais (não causas da previsão); KNN mostra os vizinhos usados.
+
+Torneios com menos de 50 mapas válidos, menos de 10 dias distintos ou sem as duas classes em treino/teste são recusados com **Não há histórico suficiente para treinamento**. Não usamos o modelo de outro torneio nem dados fictícios como alternativa. Um erro de coleta é informado separadamente da falta de histórico. A cobertura é a dos resultados retornados pela fonte, não uma garantia de completude do evento.
+
+O cache dura até 15 minutos no navegador, na CDN para respostas de sucesso e na memória da função (até oito eventos). Novas instâncias podem precisar treinar novamente; não há banco persistente. A chamada a um torneio em cache não precisa repetir o treino. Atualizações da fonte aparecem após expirar o cache. O botão Carregar análise permite tentar novamente após uma falha, respeitando o cache do servidor.
+
+A função depende do runtime Python 3.12 e de `requirements.txt` na raiz, com duração máxima de 60 segundos. Para limitar custo e tempo, consultas acima de 1000 séries ou 1500 mapas são recusadas, pedindo uma fase específica. Cold start e tempo de rede variam. `python -m unittest discover -s ml -p 'test_*.py'` inclui cache, rejeição de histórico insuficiente e paridade de inferência Python/JS dos três classificadores. O snapshot histórico versionado permanece como material reprodutível; a tela dinâmica não o usa como fallback silencioso.

@@ -1,0 +1,12 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import vm from 'node:vm';
+const read=p=>JSON.parse(readFileSync(new URL('../data/processed/'+p,import.meta.url)));
+const payload={report:read('experiment.json'),snapshot:read('snapshot.json'),model:read('match-model.json')};
+function setup(){const nodes={};const make=()=>({value:'',hidden:false,style:{},options:[],selectedOptions:[{textContent:'Todos os mapas'}],handlers:{},children:[],addEventListener(k,fn){this.handlers[k]=fn},add(o){this.options.push(o)},replaceChildren(...cs){this.children=cs;this.options=cs;if(cs.length)this.value=cs[0].value},append(...cs){this.children.push(...cs)}});
+ const get=id=>nodes[id]??=(make());get('analysis-event').options=[{value:'3218'},{value:'4024'}];get('analysis-map').options=[{value:''}];const calls=[],states=[];
+ const code=readFileSync(new URL('../src/lab.js',import.meta.url),'utf8').replace(/^import .*\n/,'');
+ vm.runInNewContext(code,{setPredictor:(...x)=>states.push(x),document:{getElementById:get,createElement:make},location:{search:'?event=3218'},history:{replaceState(){}},URLSearchParams,Option:function(t,v){this.textContent=t;this.value=v},fetch:()=>new Promise(resolve=>calls.push(resolve))});
+ return {nodes,calls,states,reply(i,data,ok=true){calls[i]({ok,json:async()=>data})}};
+}
+const tick=()=>new Promise(r=>setImmediate(r));
+test('sem histórico mostra mensagem e mantém previsão desativada',async()=>{const s=setup();s.reply(0,{error:'Não há histórico suficiente para treinamento.'},false);await tick();assert.match(s.nodes['analysis-status'].textContent,/histórico suficiente/);assert.equal(s.nodes['analysis-content'].hidden,true);assert.equal(s.states.at(-1)[0],null)});
+test('troca de torneio não reaproveita resposta atrasada; cache evita novo fetch',async()=>{const s=setup();s.nodes['analysis-event'].value='4024';s.nodes['analysis-event'].handlers.change();s.reply(1,{error:'Não há histórico suficiente'},false);await tick();s.reply(0,payload);await tick();assert.equal(s.nodes['analysis-content'].hidden,true);s.nodes['analysis-event'].value='3218';s.nodes['analysis-event'].handlers.change();s.reply(2,payload);await tick();assert.equal(s.states.at(-1)[0].eventId,3218);assert.equal(s.nodes['analysis-content'].hidden,false);s.nodes['analysis-event'].handlers.change();await tick();assert.equal(s.calls.length,3)});
